@@ -12,8 +12,6 @@ image:
   path: /assets/img/posts/ai_human_cybersecurity_cover.jpg
   alt: "AI and the future of cybersecurity professionals"
 
-toc: true
-
 ---
 
 
