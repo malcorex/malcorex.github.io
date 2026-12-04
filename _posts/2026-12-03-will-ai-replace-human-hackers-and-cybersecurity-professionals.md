@@ -18,7 +18,7 @@ image:
 
 **Research Cut-off Date:** December 2, 2026
 
-Estimated Reading Time: 100 minutes
+Estimated Reading Time: 98 minutes
 
 ---
 
@@ -39,6 +39,20 @@ The article also investigates cognitive dependency, changes to the junior-to-sen
 It concludes that AI will replace or reduce the need for humans in some tasks and reshape many professional roles. The most resilient professionals will likely be those who combine deep technical knowledge, critical thinking, adaptability, and the ability to direct and validate increasingly capable AI systems.
 
 **Keywords:** Artificial Intelligence, Cybersecurity, AI Agents, Vulnerability Research, Exploit Development, Bug Bounty, Reverse Engineering, Windows Kernel, Driver Security, Software Engineering, Cognitive Offloading, Cybersecurity Workforce, Post-Quantum Cryptography.
+
+---
+
+## A Note to the Reader
+
+I recognize that this is a lengthy article, and I appreciate the time and effort required to read it. However, I believe that some questions deserve more than a brief explanation or a superficial answer. The future of cybersecurity, the evolution of artificial intelligence, and the changing value of human expertise are among them.
+
+My intention is not simply to present information about current AI capabilities, but to provide you with a broader perspective, valuable insights, and a deeper understanding of the changes shaping our field.
+
+I hope that by reading this article, you will gain knowledge that extends beyond the present moment, helps you make better-informed decisions, prepares you for future challenges, and ultimately strengthens your chances of professional success.
+
+**The time you invest in understanding these developments today may become one of your greatest advantages tomorrow.**
+
+Thank you sincerely for taking the time to read this article
 
 ---
 
@@ -182,7 +196,11 @@ This review employed a targeted, non-systematic approach to identify, select, an
 
 Initial sources were identified through multiple channels, including selected Telegram channels focused on cybersecurity, artificial intelligence, vulnerability research, technical publications, and industry developments. Generative AI tools, specifically ChatGPT (OpenAI) and DeepSeek, were also used as research assistants to explore relevant topics, identify potentially relevant publications, and generate additional research leads for further investigation.
 
-In addition to supporting the research process, generative AI tools were used to assist with the writing and development of this article. Their contributions included brainstorming, organizing research materials, developing and refining section structures, improving academic language, editing and rewriting passages, and assisting with the synthesis and presentation of complex technical information. AI-generated suggestions and draft text were treated as preliminary material requiring human review, critical evaluation, and editorial refinement. The use of these tools did not replace the author's responsibility for the research, interpretation of evidence, selection of arguments, and final conclusions.
+Generative AI tools were used to make parts of the research and writing process faster and more efficient. They helped with brainstorming, organizing research materials, planning sections, improving language, editing text, and explaining complex technical topics.
+
+**AI was used as an assistant to save time and improve efficiency. The entire writing process was not handed over to AI, and this article was not written entirely by AI.**
+
+AI-generated suggestions and text were reviewed, checked, and edited by the author. **The author remained responsible for the research, analysis, arguments, and final conclusions presented in this article.**
 
 Telegram channels and AI-generated suggestions served as discovery resources and were not treated as authoritative sources of evidence. Relevant claims and findings were examined against their original sources whenever available, prioritizing academic publications, technical research papers, security advisories, official reports, institutional publications, and other primary materials.
 
