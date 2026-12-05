@@ -18,8 +18,6 @@ image:
 
 **Research Cut-off Date:** December 2, 2026
 
-Estimated Reading Time: 98 minutes
-
 ---
 
 ## Abstract
