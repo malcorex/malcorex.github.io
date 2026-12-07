@@ -20,6 +20,10 @@ image:
 
 ---
 
+# *“The real danger is not that computers will begin to think like men, but that men will begin to think like computers.”*
+
+**— Sydney J. Harris**
+
 ## Abstract
 
 Artificial Intelligence (AI) is fundamentally changing cybersecurity. Modern AI systems can assist with vulnerability discovery, exploit development, reverse engineering, penetration testing, threat intelligence, incident response, and software engineering. More importantly, agentic AI systems are increasingly capable of executing multi-step operations with limited human intervention.
@@ -48,9 +52,7 @@ My intention is not simply to present information about current AI capabilities 
 
 #### How to Approach This Article
 
-I understand that readers have different backgrounds, levels of experience, and learning objectives. Therefore, **you do not necessarily need to read every section of this article.**
-
-If you are already experienced in cybersecurity, ethical hacking, vulnerability research, penetration testing, reverse engineering, or related fields, you may navigate directly to the sections that interest you most. You can also focus on topics where you believe your knowledge needs improvement or where you would like to explore new perspectives. There is no need to spend time revisiting concepts you already understand thoroughly.
+I understand that readers have different backgrounds, levels of experience, and learning objectives. Therefore, before diving into the article, I recommend reviewing the section headings to gain an overview of its structure and identify the topics most relevant to your interests. **You do not necessarily need to read every section of this article**; you can focus on the areas that best match your experience and learning goals.
 
 However, if you are relatively new to these subjects, **I strongly encourage you to read the entire article, from beginning to end.** The discussions, technical examples, research findings, and conceptual framework are designed to build upon one another and contribute to a broader, interconnected argument. Reading the sections in sequence will help you develop the necessary context, understand the arguments presented, evaluate the evidence, and ultimately reach a clearer understanding of the central research question:
 
@@ -232,7 +234,7 @@ In addition, six supplementary videos were consulted as sources of qualitative p
 
 ### 3.3 Evidence Classification
 
-The following distinctions are used throughout the article:
+The following categories describe the different types of evidence presented in this article and provide a framework for understanding their nature, significance, and limitations:
 
 | Evidence category | Interpretation |
 |---|---|
@@ -270,7 +272,7 @@ Four concepts provide a useful framework for understanding this transition. They
 
 ### 4.1 Knowledge Gap
 
-The Knowledge Gap describes the difference between what a beginner can accomplish and what an experienced specialist can accomplish.
+The Knowledge Gap describes the difference between what a beginner can accomplish and what an experienced specialist can accomplish [7].
 
 Before widespread generative AI, beginners often faced substantial barriers:
 
@@ -298,7 +300,7 @@ A beginner who produces a working proof of concept with AI may still be unable t
 
 ### 4.2 Knowledge Impact
 
-Knowledge Impact describes how much a person's knowledge contributes to the outcome of a task.
+Knowledge Impact describes how much a person's knowledge contributes to the outcome of a task [7]. 
 
 Before AI assistants, a person often needed substantial knowledge even to obtain an initial answer.
 
@@ -341,6 +343,14 @@ A researcher with deeper technical understanding may identify less obvious oppor
 - A mismatch between documented behavior and actual implementation.
 - A vulnerability chain involving multiple components.
 - A weakness that conventional automated tools do not understand.
+
+It is worth clarifying that the expression *Knowledge Edge* can also be associated with another meaning: the **frontier or boundary of knowledge**, referring to the limits of what is currently known and the extent to which human understanding can be expanded [7].
+
+Although AI can accelerate the exploration and expansion of this knowledge frontier, the process of advancing human knowledge existed long before the emergence of AI. AI has primarily accelerated an ongoing process rather than introduced an entirely new phenomenon.
+
+However, this second interpretation is not the focus of the present framework and does not require further examination in the context of this research question.
+
+**The Knowledge Edge examined in this article refers specifically to the first meaning: the intellectual and practical advantage gained by individuals who possess sufficient depth of knowledge to recognize opportunities, question assumptions, and investigate problems beyond the capabilities of routine approaches.**
 
 The Knowledge Edge is not simply knowing more facts.
 
@@ -460,16 +470,16 @@ Recent research demonstrates that these capabilities have progressed beyond simp
 
 Anthropic's Mythos Preview report described several previously unknown vulnerabilities, including:
 
-- A 27-year-old OpenBSD TCP SACK vulnerability that could cause a denial of service.
-- A 17-year-old FreeBSD NFS vulnerability, CVE-2026-4747, that could permit unauthenticated remote code execution with root privileges under specified conditions.
+- A 27-year-old vulnerability in OpenBSD's TCP Selective Acknowledgment (SACK) implementation that could allow remote attackers to crash vulnerable systems, resulting in a denial of service.
+- A 17-year-old remote code execution vulnerability in FreeBSD's NFS service, CVE-2026-4747, which Anthropic reported that Mythos Preview autonomously discovered and exploited to obtain root access under its testing conditions [8,54].
 
-Anthropic also reported that Mythos generated working JavaScript shell exploits 181 times in a particular Firefox 147 evaluation, compared with two successes for Opus 4.6 in the same reported testing setup [8].
+Anthropic also reported that Mythos Preview developed working JavaScript shell exploits 181 times in a particular evaluation involving Firefox 147's JavaScript engine, while Opus 4.6 succeeded only twice in several hundred attempts. Mythos Preview also achieved register control in 29 additional cases [8].
 
 These are significant results, but the context matters.
 
-The 181 successful exploit attempts do not represent 181 unique vulnerabilities. The test harness also did not include the browser sandbox and certain defense-in-depth protections normally present in production environments.
+The reported 181 successful exploit-development results should not be interpreted as 181 distinct vulnerabilities. Furthermore, the evaluation used a testing harness that mimicked a Firefox 147 content process without the browser's process sandbox or other defense-in-depth mitigations [8].
 
-The correct conclusion is that AI has demonstrated advanced vulnerability discovery and exploit-development capabilities in defined environments, not that it can automatically compromise every real-world browser.
+Consequently, these results demonstrate advanced vulnerability discovery and exploit-development capabilities in defined testing environments. They do not establish that the same exploits would automatically compromise fully protected, real-world browser installations.
 
 ### 5.4 Vulnerability Operations and VulnOps
 
@@ -515,15 +525,15 @@ Nevertheless, the security consequences can be substantial. A single operator ma
 
 ### 6.1 AI Capability Trends
 
-Across the combined TH1.1 and TH2 task sets, METR estimated that AI task horizons were doubling approximately every 3.61 months (95% CI: 2.08–4.94 months) [9].
+Across the combined Time Horizon 1.1 (TH1.1) and Time Horizon 2 (TH2) task suites, METR estimated that AI agents' task-completion time horizons were doubling approximately every 3.61 months (95% CI: 2.08–4.94 months), or roughly 110 days [9].
 
-This result should be interpreted carefully.
+A task-completion time horizon does not measure how long an AI agent can operate autonomously. Instead, it measures the estimated duration of a task, based on the time a human expert would need to complete it, at which the AI agent is predicted to achieve a specified probability of success. For example, the 50% time horizon represents the task duration at which the agent is predicted to succeed in approximately half of its attempts [9].
 
-METR measures the length of tasks that AI systems can complete with a defined probability of success. It does not mean that a model can work independently for a fixed number of hours without supervision, nor does it mean that every technical discipline is improving at the same rate.
+Therefore, the 3.61-month estimate describes the growth rate of this benchmark-specific, human-time-based measure. It does not mean that general AI intelligence, every AI capability, overall productivity, or the ability to automate jobs is doubling every 3.61 months.
 
-It is evidence of rapid progress in the benchmarked tasks, not a universal law of AI development.
+METR's task-horizon evaluations primarily cover software engineering, machine learning, and cybersecurity tasks. The November 2026 update also incorporates TH2 tasks involving additional challenges, including research and judgment-based activities. Nevertheless, these evaluations represent selected benchmark tasks rather than the full range of activities involved in real-world jobs [9].
 
-This estimate is specific to METR's evaluated task sets and should not be interpreted as a universal rate of AI progress. METR's separate MCI analysis did not reveal an obvious overall acceleration or deceleration across all public frontier models examined [9].
+In a separate analysis, METR's Capability Index (MCI), a composite measure of model capabilities, showed no strong evidence of overall acceleration or deceleration in the public frontier-model trend examined. The researchers also noted that some developer-specific changes remained uncertain and sensitive to methodological choices [9].
 
 ### 6.2 Reverse Engineering and the Limits of Benchmark Generalization
 
@@ -591,7 +601,9 @@ Its reported results included:
 - **291 information-leak proof-of-concept results.**
 - **1,169 working local privilege-escalation exploits.**
 - **948 unique local privilege-escalation vulnerabilities**, for which 948 distinct patches were developed.
-- Approximately **$1.213 million in API-credit costs** for the reported run.
+- **$1,213,430 in API credits** for the reported mid-October 2026 research run, equivalent to approximately **$1,279 per local privilege escalation exploit** [13].
+
+OpenAI clarified that these costs reflect the specific models, target configurations, and workflow used in the evaluation. The company also characterized the reported costs as more of an upper-bound estimate because the primary objective of the research was to evaluate methodology and model capabilities rather than optimize operational costs [13].
 
 The distinction between 1,169 and 948 is important.
 
@@ -714,17 +726,17 @@ It is misleading to assign a single automation score to all cybersecurity profes
 
 The following table describes likely task-level exposure. These are qualitative assessments, not measured job-loss probabilities.
 
-| Professional role | Tasks with substantial automation potential | Responsibilities likely to remain important |
-|---|---|---|
-| SOC Tier 1 Analyst | Alert classification, enrichment, routine triage | Incident context, escalation, validation, response decisions |
-| Penetration Tester | Reconnaissance, standard checks, repetitive exploitation workflows | Scoping, authorization, complex attack paths, impact assessment |
-| Bug Bounty Hunter | URL and parameter processing, common-pattern testing, report drafting | Business logic, unusual behavior, exploit chaining, originality |
-| Vulnerability Researcher | Static analysis assistance, candidate generation, test harness development | Root-cause analysis, reproducibility, novel hypotheses, technical validation |
-| Reverse Engineer | Initial binary summarization, function explanation, pattern recognition | Complex behavior analysis, architecture, debugging, interpretation |
-| Malware Analyst | Initial triage, feature extraction, repetitive classification | Novel malware analysis, adversarial behavior, operational context |
-| Incident Responder | Log correlation, evidence summarization, routine investigation | Containment strategy, business impact, coordination, accountability |
-| Product Security Engineer | Code review assistance, automated test generation, patch suggestions | Architecture, design decisions, risk acceptance, remediation validation |
-| ICS/OT Security Specialist | Monitoring support, documentation, anomaly triage | Safety, process context, resilience, manual operation, recovery decisions |
+| Professional role          | Tasks with substantial automation potential                             | Responsibilities likely to remain important                                  |
+| -------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| SOC Tier 1 Analyst         | Alert classification, enrichment, routine triage                        | Incident context, escalation, validation, response decisions                 |
+| Penetration Tester         | Reconnaissance, standard checks, repetitive exploitation workflows      | Scoping, authorization, complex attack paths, impact assessment              |
+| Bug Bounty Hunter          | URL and parameter processing, common-pattern testing, report drafting   | Business logic, unusual behavior, exploit chaining, originality              |
+| Vulnerability Researcher   | Static analysis, candidate generation, test harness development         | Root-cause analysis, reproducibility, novel hypotheses, technical validation |
+| Reverse Engineer           | Initial binary summarization, function explanation, pattern recognition | Complex behavior analysis, architecture, debugging, interpretation           |
+| Malware Analyst            | Initial triage, feature extraction, repetitive classification           | Novel malware analysis, adversarial behavior, operational context            |
+| Incident Responder         | Log correlation, evidence summarization, routine investigation          | Containment strategy, business impact, coordination, accountability          |
+| Product Security Engineer  | Code review, automated test generation, patch suggestions               | Architecture, design decisions, risk acceptance, remediation validation      |
+| ICS/OT Security Specialist | Monitoring, documentation, anomaly triage                               | Safety, process context, resilience, manual operation, recovery decisions    |
 
 ### 7.1 Entry-Level and Junior Positions
 
@@ -772,7 +784,7 @@ The SANS/GIAC 2026 Cybersecurity Workforce Research Report collected responses f
 
 The report found that 74% of cybersecurity teams reported changes in team size or role structures associated with AI adoption, while 16% identified workforce reduction as one of the reported effects [22].
 
-The SANS/GIAC findings reflect the reported experiences of 947 respondents, many of whom held cybersecurity or information-security leadership responsibilities. The reported workforce-reduction figure represents respondents identifying workforce reduction as an impact associated with AI adoption; it does not mean that 16% of cybersecurity jobs had been eliminated. The sample should not be interpreted as a census of the global cybersecurity workforce [22].
+The reported workforce-reduction figure represents respondents identifying workforce reduction as an impact associated with AI adoption; it does not mean that 16% of cybersecurity jobs had been eliminated. The sample should not be interpreted as a census of the global cybersecurity workforce [22].
 
 ### 7.3 Labor-Market Data: A More Balanced View
 
@@ -814,7 +826,7 @@ It can happen gradually:
 
 This is why task-level analysis is important.
 
-A company may automate a substantial proportion of a role without eliminating every person who performs it.
+**A company may automate a substantial proportion of a role without eliminating every person who performs it.**
 
 ### 7.5 The Emergence of AI-Driven Security Engineers
 
@@ -832,7 +844,7 @@ Potential responsibilities include:
 - Automating detection and remediation.
 - Monitoring model behavior.
 - Designing secure testing environments.
-- Maintaining auditability and accountability.
+- Maintaining **auditability and accountability**.
 
 Other emerging roles may include:
 
@@ -849,7 +861,7 @@ These roles are possibilities rather than guaranteed job titles.
 
 AI also introduces an economic issue: access to compute, data, infrastructure, high-quality models, and engineering resources.
 
-OpenAI's Linux kernel project reported approximately $1.213 million in API-credit costs [13].
+OpenAI's mid-October 2026 Linux kernel vulnerability research run incurred a reported cost of $1,213,430 in API credits [13]. This figure applies to that specific research run and workflow rather than representing a general estimate of the cost of kernel vulnerability research. OpenAI also noted that the reported costs should be considered an upper-bound estimate because cost optimization was not the primary objective of the evaluation [13].
 
 This illustrates that large-scale AI-assisted research can require substantial resources.
 
@@ -945,6 +957,14 @@ Two operational models are important:
 The second model may become more common as agents become more capable.
 
 However, reduced supervision must not mean unlimited permissions.
+
+#### The Verification Bottleneck: When Human Oversight Cannot Keep Up
+
+One of the most important limitations of increasingly autonomous AI systems is the possibility that their output volume may exceed human verification capacity.
+
+An AI agent may generate thousands of test cases, hundreds of vulnerability hypotheses, numerous proof-of-concept implementations, and large volumes of execution logs within a relatively short period. When multiple agents operate in parallel, the amount of generated evidence and proposed actions can become difficult for human reviewers to inspect individually.
+
+This creates a verification bottleneck: the system may continue generating results faster than humans can understand, reproduce, assess, and validate them.
 
 ### 8.6 Integrity and Trust
 
@@ -1046,7 +1066,7 @@ The goal is not to automate everything without supervision.
 
 It is to ensure that defensive processes can respond at a speed that matches the threats they face.
 
-### 9.5 Friction-Based Defense Versus Hard Security Barriers
+### 9.5 Friction-Based Defenses Versus Structural Security Controls
 
 Some traditional security mechanisms increase the time, complexity, or cost required to exploit a system.
 
@@ -1172,7 +1192,7 @@ It includes:
 - Understanding system constraints.
 - Selecting appropriate abstractions.
 - Managing complexity.
-- Reviewing generated code.
+- Independently evaluating and validating AI-generated code for correctness, security, and suitability.
 - Debugging unexpected behavior.
 - Ensuring security and reliability.
 - Maintaining software over time.
@@ -1317,13 +1337,15 @@ This is not an argument against AI. It is an argument for retaining the intellec
 
 ### 12.5 The AI-Acceleration and Ethical-Risk View
 
-Robert O'Callahan's September 2026 article, *Goodbye Google*, describes his decision to resign from Google because of concerns about the speed and direction of AI development [30].
+Robert O'Callahan's September 24, 2026 article, Goodbye Google, describes his decision to resign from Google because of his concerns about the speed and direction of AI development [30].
 
-His concerns include economic disruption, alignment, cognitive dependence, and the concentration of power.
+Importantly, O'Callahan explained that he was not directly working on AI capabilities. His work focused on tools for hardware chip design, which he believed could accelerate the development of more powerful AI hardware by making AI chips cheaper and faster.
 
-This is a personal ethical and professional position, not an empirical demonstration that AI development will necessarily produce catastrophic outcomes.
+His concerns extend beyond technical alignment and existential risks. He also highlights economic disruption, cognitive surrender, concentration of power, cybersecurity risks, and the lack of accountability associated with increasingly capable AI systems.
 
-It is nevertheless an important reminder that people working on advanced technology may disagree about whether accelerating capability is always desirable.
+However, this represents an individual's ethical and professional position rather than empirical evidence that AI development will necessarily produce catastrophic outcomes.
+
+His perspective is important because it demonstrates that even professionals contributing indirectly to technological progress may question whether accelerating AI development is always desirable.
 
 ### 12.6 The Manual-Research View
 
@@ -1537,7 +1559,7 @@ On December 1, 2026, the UK's National Cyber Security Centre (NCSC) stated that 
 
 On December 2, 2026, the U.S. National Security Agency (NSA) advised owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography. The agency cited recent disclosures from frontier AI companies concerning discoveries that affect the security of certain cryptographic systems currently in use. However, the NSA did not publicly identify the companies, algorithms, or specific discoveries involved in these disclosures [50].
 
-The NSA recommended prioritizing the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identifying quantum-vulnerable cryptographic dependencies, strengthening firmware signatures and hardware roots of trust, and implementing cryptographic agility.
+The NSA recommended prioritizing the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identifying quantum-vulnerable cryptographic dependencies, prioritizing quantum-resistant firmware signatures and hardware roots of trust, and implementing cryptographic agility.
 
 On the same day, a joint statement from the Office of the National Cyber Director (ONCD), NSA, and Cybersecurity and Infrastructure Security Agency (CISA) clarified that recent advances in frontier AI did not represent an immediate and widespread threat to cryptographic systems, based on the government's current assessment [51].
 
@@ -1823,6 +1845,14 @@ For example, someone might propose a completely new technical method. However, i
 
 Similarly, an idea may be useful without being original.
 
+Creativity does not necessarily require inventing every component of an idea from scratch. In many cases, meaningful innovation emerges from connecting existing pieces of knowledge in an unexpected and useful way.
+
+Imagine a puzzle containing one hundred pieces. Researchers may have already discovered ninety-nine of them, but the remaining piece—or a new way of connecting the existing pieces—can fundamentally change the picture.
+
+The contribution may appear small in isolation, yet become significant because of how it connects with existing knowledge.
+
+However, simply adding another piece does not automatically make an idea creative. Its originality, usefulness, and ability to improve understanding or solve a problem must still be demonstrated.
+
 **Creativity is therefore not simply the ability to generate ideas; it is the ability to produce ideas that combine originality with usefulness and meaningful value.**
 
 #### AlphaZero: An Example of Machine-Generated Creativity Before ChatGPT
@@ -1871,9 +1901,9 @@ The evidence demonstrates that AI can automate certain tasks, outperform human p
 
 - **U.S. Bureau of Labor Statistics:** Employment of Information Security Analysts was projected to grow by 21% between 2025 and 2035, with approximately 14,100 job openings annually. This projection does not isolate the causal effect of AI [23].
 
-- **Stanford Digital Economy Lab (2026):** A working paper based on payroll data from millions of U.S. workers found no evidence of widespread job displacement across the economy. However, it found that employment among workers aged 22–25 in occupations more exposed to AI was approximately 19% lower than expected based on employment trends in less AI-exposed occupations. This difference was mainly linked to fewer new hires rather than an increase in layoffs. The authors emphasize that these findings show an early employment trend, not proof that AI directly caused the decline. They also note that some of the differences become smaller after accounting for education and that certain employment trends had already begun before generative AI became widely available [45].
+- **Stanford Digital Economy Lab (2026):** Using high-frequency ADP payroll data covering millions of U.S. workers through June 2026, the researchers found no evidence of widespread, economy-wide job displacement. However, they estimated that employment among workers aged 22–25 in highly AI-exposed occupations was approximately 19% below the level it would have reached if it had followed the employment trend of similarly aged workers in less-exposed occupations. This represents a relative shortfall against a comparison trend, not a 19-percentage-point decline, a 19% reduction in total employment, or a direct estimate of jobs eliminated by AI. The researchers found that the divergence operated primarily through reduced hiring rather than increased job separations. They emphasized that these were early descriptive findings rather than causal estimates. They also noted that the observed differences became smaller after accounting for education, some divergent employment trends predated the widespread adoption of generative AI, and the estimated gap was larger in the ADP analysis sample than in national survey benchmarks [45].
 
-- **Federal Reserve Bank of Cleveland (2026):** Research examining U.S. occupational employment patterns found that unemployment increased relatively more in occupations with higher exposure to AI capabilities following the widespread availability of generative AI. The estimated difference between the least- and most-exposed occupational groups was approximately one percentage point for workers aged 23–54, with a larger difference of approximately two percentage points among younger workers aged 23–30. The researchers associated this pattern primarily with lower job-finding rates rather than consistently higher job-separation rates. These findings represent observational relationships and should not be interpreted as definitive causal evidence that AI directly caused the observed unemployment changes [46].
+- **Federal Reserve Bank of Cleveland (2026):** In their study, Cline and Kaymak compared unemployment outcomes across 20 occupational groups ranked by AI exposure. They used January 2015–December 2019 as the pre-AI baseline and May 2025–April 2026 as the post-AI comparison period. For workers aged 23–54, the increase in unemployment in the most AI-exposed occupations was approximately one percentage point greater than in the least-exposed occupations. Under the LLM-rated task-exposure measure, the estimated difference was approximately 1.3 percentage points. For workers aged 23–30, the corresponding fitted difference was approximately two percentage points. The researchers also found that, under task-based exposure measures, job-finding rates declined approximately six percentage points more in the most-exposed occupations than in the least-exposed ones. The results did not show a consistent, statistically robust relationship between AI exposure and job-separation rates. These findings represent observational relationships and should not be interpreted as definitive causal evidence that AI directly caused the observed unemployment changes [46].
 
 These findings must be interpreted within their respective populations, methodologies, and limitations. They do not prove that AI will never eliminate jobs or that every profession will continue to grow.
 
@@ -2246,5 +2276,11 @@ https://github.com/anthropics/formal-math/blob/main/lattices
 SANS Institute. (2026, August 12). *VulnOps Field Guide*.
 
 https://www.sans.org/white-papers/vulnops-field-guide
+
+[54] [Official FreeBSD Security Advisory]
+
+FreeBSD Security Advisories. (2026, March 26). FreeBSD-SA-26:08.rpcsec_gss: Remote Code Execution via RPCSEC_GSS Packet Validation.
+
+https://lists.freebsd.org/archives/freebsd-announce/2026-March/000231.html
 
 ---
