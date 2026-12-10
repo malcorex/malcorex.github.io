@@ -20,59 +20,41 @@ image:
 
 ---
 
-# *“The real danger is not that computers will begin to think like men, but that men will begin to think like computers.”*
-
-**— Sydney J. Harris**
+> *"The real danger is not that computers will begin to think like men, but that men will begin to think like computers."*
+>
+> — Sydney J. Harris
 
 ## Abstract
 
-Artificial Intelligence (AI) is fundamentally changing cybersecurity. Modern AI systems can assist with vulnerability discovery, exploit development, reverse engineering, penetration testing, threat intelligence, incident response, and software engineering. More importantly, agentic AI systems are increasingly capable of executing multi-step operations with limited human intervention.
+Artificial Intelligence (AI) is transforming cybersecurity through advances in vulnerability discovery, exploit development, reverse engineering, penetration testing, and agentic operations. These developments raise an important question: Will AI replace human hackers and cybersecurity professionals, or primarily transform their roles?
 
-These developments raise a critical question: Will AI eventually replace human hackers and cybersecurity professionals, or will it primarily transform their responsibilities?
+This article adopts a Narrative Analytical Review approach, examining technical benchmarks, real-world security incidents, academic research, and labor-market evidence. It introduces four conceptual dimensions—Knowledge Gap, Knowledge Impact, Knowledge Edge, and Knowledge Age—to explore how AI affects technical expertise and professional development.
 
-This article adopts a Narrative Analytical Review approach to examine the question through technical benchmarks, reported security incidents, academic research, institutional publications, practitioner discussions, and labor-market evidence. It introduces a conceptual framework based on four dimensions: Knowledge Gap, Knowledge Impact, Knowledge Edge, and Knowledge Age. These concepts help explain why AI can make advanced tasks accessible to beginners while simultaneously increasing the value of deep technical understanding and independent judgment.
+Recent developments, including Anthropic’s Mythos Preview, OpenAI’s Linux kernel research, and AI-driven exploitation, demonstrate increasingly advanced capabilities. However, technical capability does not automatically translate into professional replacement. Reliability, validation, accountability, cost, and organizational trust remain significant factors.
 
-Recent examples, including Anthropic's Mythos Preview, OpenAI's Linux kernel vulnerability research, AI-driven ARTEX campaigns, the Cairn framework's exploitation of MONAI Label, and the OpenAI–Hugging Face security incident, demonstrate that AI capabilities have moved beyond simple code generation and routine automation.
+The article also examines workforce transformation, cognitive dependency, the cybersecurity career pipeline, and the future of professional expertise. It concludes that AI will automate some tasks and reshape many roles, while deep technical knowledge, critical thinking, adaptability, and the ability to direct and validate AI systems will remain essential.
 
-However, technical capability does not automatically imply professional replacement. Reliability, validation, cost, accountability, security boundaries, and organizational trust remain important factors.
-
-The article also investigates cognitive dependency, changes to the junior-to-senior career pipeline, software engineering, cryptographic resilience, and four possible futures for AI development.
-
-It concludes that AI will replace or reduce the need for humans in some tasks and reshape many professional roles. The most resilient professionals will likely be those who combine deep technical knowledge, critical thinking, adaptability, and the ability to direct and validate increasingly capable AI systems.
-
-**Keywords:** Artificial Intelligence, Cybersecurity, AI Agents, Vulnerability Research, Exploit Development, Bug Bounty, Reverse Engineering, Windows Kernel, Driver Security, Software Engineering, Cognitive Offloading, Cybersecurity Workforce, Post-Quantum Cryptography.
+**Keywords:** Artificial Intelligence, Cybersecurity, AI Agents, Vulnerability Research, Exploit Development, Reverse Engineering, Windows Kernel, Driver Security, Cognitive Offloading, Cybersecurity Workforce.
 
 ---
 
 ## A Note to the Reader
 
-I recognize that this is a lengthy and detailed article, and I sincerely appreciate the time and effort required to read it. However, I believe that some questions deserve more than a brief explanation or a superficial answer. The future of cybersecurity, the evolution of artificial intelligence, and the changing value of human expertise are among them.
+This article examines the evolving relationship between artificial intelligence and cybersecurity through technical evidence, research findings, and different perspectives. Rather than offering a simple prediction, its goal is to provide a broader understanding of how AI may reshape the field and the professionals working within it.
 
-My intention is not simply to present information about current AI capabilities or speculate about whether artificial intelligence will replace human hackers and cybersecurity professionals. Rather, I aim to provide a broader perspective, examine available evidence, explore different viewpoints, and develop a deeper understanding of the changes shaping our field.
+### How to Approach This Article
 
-#### How to Approach This Article
-
-I understand that readers have different backgrounds, levels of experience, and learning objectives. Therefore, before diving into the article, I recommend reviewing the section headings to gain an overview of its structure and identify the topics most relevant to your interests. **You do not necessarily need to read every section of this article**; you can focus on the areas that best match your experience and learning goals.
-
-However, if you are relatively new to these subjects, **I strongly encourage you to read the entire article, from beginning to end.** The discussions, technical examples, research findings, and conceptual framework are designed to build upon one another and contribute to a broader, interconnected argument. Reading the sections in sequence will help you develop the necessary context, understand the arguments presented, evaluate the evidence, and ultimately reach a clearer understanding of the central research question:
+The article is organized into interconnected sections. Readers can review the headings and focus on topics relevant to their interests. However, beginners are encouraged to read it sequentially, as the discussions and examples build toward the central research question:
 
 **Will AI Replace Human Hackers and Cybersecurity Professionals?**
 
-Although some sections can be explored independently, reading the entire article will provide beginners with a much more complete understanding of the subject. My recommendation is therefore to approach this article as a structured learning journey rather than simply a collection of separate topics.
+### More Than Just an Article
 
-#### More Than Just an Article
+Given its scope, this work is intended to serve as a compact research guide that readers can revisit to explore specific concepts, examine findings, and reconsider key arguments.
 
-Given the breadth of the subject, the number of topics examined, and the depth of the discussions, this work may be better approached as a compact research guide or a concise technical book rather than a conventional blog post.
-
-It is intended to be more than something you read once and forget. You can return to individual sections whenever you need to revisit a concept, examine a particular research finding, reconsider an argument, or strengthen your understanding of a specific topic.
-
-Whether you are a beginner trying to understand how AI is changing cybersecurity or an experienced professional evaluating what these developments mean for your future, I hope this work offers something valuable to you.
-
-Ultimately, I hope that reading this article will provide knowledge that extends beyond the present moment, helps you make better-informed decisions, prepares you for future challenges, and strengthens your ability to adapt and succeed professionally.
+Whether you are beginning your journey in cybersecurity or are already an experienced professional, I hope this article provides useful insights and helps you better understand and prepare for the changes ahead.
 
 **The time you invest in understanding these developments today may become one of your greatest advantages tomorrow.**
-
-Thank you sincerely for taking the time to read this work.
 
 ---
 
@@ -212,7 +194,7 @@ The research combines five categories of material:
 
 ### 3.2 Source Identification, Selection, and AI-Assisted Writing
 
-This review employed a targeted, non-systematic approach to identify, select, analyze, and develop relevant research materials.
+This review employed a targeted, non-systematic approach to identify, select, analyze, and synthesize relevant research materials.
 
 Initial sources were identified through multiple channels, including selected Telegram channels focused on cybersecurity, artificial intelligence, vulnerability research, technical publications, and industry developments. Generative AI tools, specifically ChatGPT (OpenAI) and DeepSeek, were also used as research assistants to explore relevant topics, identify potentially relevant publications, and generate additional research leads for further investigation.
 
@@ -266,138 +248,64 @@ Its conclusions should therefore be understood as evidence-informed analysis rat
 
 ## 4. Conceptual Framework: Knowledge Gap, Knowledge Impact, Knowledge Edge, and Knowledge Age
 
-AI changes the distribution and economic value of knowledge.
-
-Four concepts provide a useful framework for understanding this transition. They are proposed as analytical concepts in this article rather than universally established scientific metrics.
+AI is changing how knowledge is acquired, applied, and valued. Four concepts provide a framework for understanding this transition. They are proposed as analytical concepts in this article rather than universally established scientific metrics.
 
 ### 4.1 Knowledge Gap
 
-The Knowledge Gap describes the difference between what a beginner can accomplish and what an experienced specialist can accomplish [7].
+The Knowledge Gap describes the difference between what beginners and experienced specialists can accomplish [7].
 
-Before widespread generative AI, beginners often faced substantial barriers:
+Traditionally, beginners faced barriers such as finding documentation, understanding unfamiliar concepts, learning specialized tools, and solving problems independently.
 
-- Finding appropriate documentation.
-- Understanding unfamiliar terminology.
-- Learning specialized tools.
-- Debugging errors.
-- Connecting concepts from different technical domains.
-- Knowing which search terms would lead to useful information.
-- Understanding how to approach a problem independently.
+AI reduces some of these barriers by providing explanations, generating code, assisting with debugging, and making specialized information more accessible.
 
-AI reduces some of these barriers.
-
-A beginner can now ask questions in ordinary language, obtain explanations, generate starter code, and receive assistance with unfamiliar concepts.
-
-This can allow an inexperienced person to perform tasks that were previously difficult without assistance.
-
-However, a reduced Knowledge Gap does not mean that expertise has disappeared.
-
-It means that beginners can access some of the outputs of expertise more easily.
+However, easier access to expert-level assistance does not mean that expertise has disappeared.
 
 **AI can reduce the time required to obtain an expert-like result without necessarily providing expert-level understanding.**
 
-A beginner who produces a working proof of concept with AI may still be unable to explain its underlying mechanism, identify its limitations, or adapt it when the environment changes.
+A beginner may produce a working proof of concept with AI but still lack the knowledge to explain its underlying mechanisms, identify its limitations, or adapt it to unfamiliar environments.
 
 ### 4.2 Knowledge Impact
 
-Knowledge Impact describes how much a person's knowledge contributes to the outcome of a task [7]. 
+Knowledge Impact describes how much a person's knowledge contributes to the outcome of a task [7].
 
-Before AI assistants, a person often needed substantial knowledge even to obtain an initial answer.
+AI can now perform tasks that previously required considerable technical knowledge, such as explaining Windows APIs, generating fuzzing harnesses, analyzing crashes, and summarizing technical documentation.
 
-Today, an AI system can provide a useful response after receiving a relatively simple prompt.
+However, experienced researchers remain better equipped to recognize incorrect assumptions, design meaningful experiments, interpret results, and validate potential vulnerabilities.
 
-Consider vulnerability research.
-
-A beginner can ask an AI system to:
-
-- Enumerate parameters from archived URLs.
-- Explain an unfamiliar Windows API.
-- Generate a basic fuzzing harness.
-- Suggest possible causes of a crash.
-- Summarize a protocol specification.
-- Explain an unfamiliar function in a decompiler.
-
-The beginner may receive a useful result without understanding every underlying detail.
-
-However, knowledge still has a major effect on the quality of the final result.
-
-An experienced researcher can identify missing assumptions, recognize misleading output, choose better experiments, and determine whether an apparent vulnerability is actually meaningful.
-
-Therefore, the Knowledge Impact of basic knowledge may decline in some routine tasks, while deep knowledge becomes more important for complex interpretation and validation.
+Consequently, the contribution of basic knowledge may decline in routine tasks, while deep technical understanding becomes increasingly important for complex problems.
 
 Knowledge has not become irrelevant. Its role is changing.
 
 ### 4.3 Knowledge Edge
 
-Knowledge Edge refers to the advantage held by people who understand a field deeply enough to work beyond routine patterns.
+Knowledge Edge refers to the practical advantage gained by individuals who understand a field deeply enough to work beyond routine patterns.
 
-When thousands of researchers use similar models and automation frameworks, their workflows may converge.
+When researchers rely on similar AI models and automation frameworks, their workflows and investigative approaches may converge.
 
-They may investigate the same obvious targets, search for the same common vulnerabilities, and generate similar hypotheses.
+Deeper technical understanding can help researchers identify less obvious opportunities, including unusual trust boundaries, undocumented assumptions, unexpected state transitions, and vulnerabilities involving multiple components.
 
-A researcher with deeper technical understanding may identify less obvious opportunities:
-
-- An unusual trust boundary.
-- A hidden assumption in a driver interface.
-- A state transition not covered by normal tests.
-- A mismatch between documented behavior and actual implementation.
-- A vulnerability chain involving multiple components.
-- A weakness that conventional automated tools do not understand.
-
-It is worth clarifying that the expression *Knowledge Edge* can also be associated with another meaning: the **frontier or boundary of knowledge**, referring to the limits of what is currently known and the extent to which human understanding can be expanded [7].
-
-Although AI can accelerate the exploration and expansion of this knowledge frontier, the process of advancing human knowledge existed long before the emergence of AI. AI has primarily accelerated an ongoing process rather than introduced an entirely new phenomenon.
-
-However, this second interpretation is not the focus of the present framework and does not require further examination in the context of this research question.
+The term *Knowledge Edge* can also refer to the **frontier or boundary of knowledge**, describing the limits of existing understanding and opportunities to expand it [7]. Although AI can accelerate this process, expanding human knowledge is not a phenomenon introduced by AI. This alternative interpretation is not the focus of the present framework.
 
 **The Knowledge Edge examined in this article refers specifically to the first meaning: the intellectual and practical advantage gained by individuals who possess sufficient depth of knowledge to recognize opportunities, question assumptions, and investigate problems beyond the capabilities of routine approaches.**
 
-The Knowledge Edge is not simply knowing more facts.
-
-It is the ability to recognize what is missing, what is unusual, and what deserves investigation.
+The Knowledge Edge is not simply knowing more facts. It is the ability to recognize what is missing, what is unusual, and what deserves investigation.
 
 ### 4.4 Knowledge Age and Skill Half-Life
 
-Knowledge Age refers to the amount of time that has passed since a person acquired or last updated a particular piece of knowledge.
+Knowledge Age refers to the time elapsed since knowledge was acquired or last updated. Its relevance depends on how quickly the subject evolves. For example, fundamental operating-system concepts may remain useful for decades, while knowledge of specific tools and software versions can become outdated much sooner.
 
-As technology changes, some knowledge may become outdated. However, older knowledge is not necessarily useless. Its relevance depends on the subject and how quickly that field evolves.
+A related concept is **Skill Half-Life**, which refers to the estimated time required for the practical value of a skill to decline by a defined amount if it is not updated.
 
-For example, knowledge of fundamental operating-system concepts may remain useful for decades, while knowledge of a specific security tool or software version may become outdated much sooner.
+These concepts are distinct:
 
-A related but different concept is **Skill Half-Life**.
+- **Knowledge Age:** How long ago knowledge was acquired or updated.
+- **Skill Half-Life:** How quickly the practical value of a skill declines.
 
-Skill Half-Life refers to the estimated time required for the usefulness or relative value of a skill to decline by a defined amount, assuming that the skill is not updated or refreshed.
+There is no universally established Skill Half-Life for hacking or programming. Measuring it would require longitudinal research into changes in skill relevance, performance, and market demand.
 
-For example, a particular penetration-testing technique may become less valuable as automated tools become capable of performing the same task.
+The key point is that not all knowledge becomes outdated at the same rate. Cybersecurity professionals must continuously update their skills to maintain their practical value.
 
-These concepts should not be confused:
-
-- **Knowledge Age:** How much time has passed since knowledge was acquired or updated.
-- **Skill Half-Life:** How quickly the practical value of a skill declines over time.
-
-Both concepts are relevant to cybersecurity professionals because technologies, attack techniques, security tools, and market requirements constantly evolve.
-
-However, there is no universal or scientifically established Skill Half-Life for hacking or programming. Its measurement would require longitudinal research examining changes in skill relevance, performance, and market demand.
-
-Therefore, the main conclusion is not that all knowledge quickly becomes useless, but that professionals must continuously update their knowledge to maintain its practical value.
-
-### 4.5 Operational Definitions for Future Research
-
-To make these concepts more useful, future studies could measure them through observable indicators.
-
-| Concept | Proposed operational indicator |
-|---|---|
-| Knowledge Gap | Performance difference between novice and expert participants solving the same task, with and without AI assistance. |
-| Knowledge Impact | The contribution of subject knowledge to accuracy, completeness, reproducibility, and validation quality. |
-| Knowledge Edge | Ability to solve unfamiliar or out-of-distribution problems and identify weaknesses not found by standard workflows. |
-| Knowledge Age | Time elapsed since a person last acquired or updated specific knowledge, considered alongside its continued accuracy and relevance. |
-| Skill Half-Life | Estimated time required for a skill's usefulness or relative market value to decline by a defined amount without refresh or retraining. |
-
-These indicators are proposed for future research and have not yet been validated through longitudinal studies.
-
-This article does not assign numerical scores or weights to the four dimensions.
-
-### 4.6 AI Adoption as an Uneven Transition
+### 4.5 AI Adoption as an Uneven Transition
 
 The adoption of AI should be understood as an uneven technological and organizational transition rather than a process with a predictable equilibrium.
 
@@ -417,109 +325,61 @@ Equilibrium does not mean that AI stops progressing. It means that organizations
 
 ### 5.1 Offensive Security
 
-AI systems can assist with:
+AI can assist with reconnaissance, source-code review, vulnerability hypothesis generation, script development, exploit debugging, attack-path planning, data analysis, and report preparation.
 
-- Reconnaissance and information gathering.
-- Source-code review.
-- Identification of suspicious input-handling paths.
-- Script and tool development.
-- Vulnerability hypothesis generation.
-- Exploit debugging.
-- Attack-path planning.
-- Data parsing and analysis.
-- Report preparation.
+**The biggest change is not necessarily the creation of entirely new attack techniques, but the reduction in the time and effort needed to combine existing techniques.**
 
-The biggest change is not necessarily the creation of entirely new attack techniques.
-
-It is the reduction in the time and effort needed to combine existing techniques.
-
-An experienced operator can use AI to accelerate repetitive activities while retaining control over the research strategy.
-
-A less experienced operator can use AI to perform activities that would otherwise be outside their current capabilities.
-
-This lowers the barrier to entry for both legitimate security work and malicious activity.
+Experienced operators can use AI to accelerate repetitive tasks, while less experienced individuals can perform activities beyond their current capabilities. This lowers the barrier to entry for both legitimate security research and malicious activity.
 
 ### 5.2 Defensive Security
 
-AI can support:
+AI can support alert triage, log analysis, malware classification, threat intelligence, incident response, detection-rule development, code auditing, vulnerability prioritization, and patch analysis.
 
-- Security alert triage.
-- Log analysis.
-- Malware classification.
-- Threat intelligence summarization.
-- Incident-response documentation.
-- Detection-rule development.
-- Configuration review.
-- Code auditing.
-- Vulnerability prioritization.
-- Patch analysis.
+However, plausible explanations are not proof of correct analysis. Security professionals must still validate evidence, understand the affected environment, and distinguish genuine threats from misleading signals.
 
-However, a plausible explanation is not proof that an incident has been correctly understood.
-
-Security analysts still need to validate evidence, understand the affected environment, and distinguish between a real compromise and a misleading signal.
-
-AI can make defensive workflows faster, but its output must remain subject to validation.
+AI can accelerate defensive workflows, but its output requires human validation.
 
 ### 5.3 Vulnerability Research and Exploit Development
 
-This is one of the most important areas for the research question.
-
-AI can help researchers inspect code, identify suspicious control flow, suggest possible memory-safety problems, generate test inputs, reproduce failures, and assist with exploit development.
-
-Recent research demonstrates that these capabilities have progressed beyond simple autocomplete.
+AI can assist with code inspection, suspicious control-flow identification, memory-safety analysis, test-case generation, crash reproduction, and exploit development. Recent research demonstrates capabilities beyond simple code completion.
 
 Anthropic's Mythos Preview report described several previously unknown vulnerabilities, including:
 
-- A 27-year-old vulnerability in OpenBSD's TCP Selective Acknowledgment (SACK) implementation that could allow remote attackers to crash vulnerable systems, resulting in a denial of service.
-- A 17-year-old remote code execution vulnerability in FreeBSD's NFS service, CVE-2026-4747, which Anthropic reported that Mythos Preview autonomously discovered and exploited to obtain root access under its testing conditions [8,54].
+- A 27-year-old vulnerability in OpenBSD's TCP Selective Acknowledgment (SACK) implementation that could cause a denial of service through remote exploitation.
+- A 17-year-old remote code execution vulnerability in FreeBSD's NFS service, CVE-2026-4747, which Mythos Preview reportedly discovered and exploited autonomously to obtain root access under testing conditions [8,43].
 
-Anthropic also reported that Mythos Preview developed working JavaScript shell exploits 181 times in a particular evaluation involving Firefox 147's JavaScript engine, while Opus 4.6 succeeded only twice in several hundred attempts. Mythos Preview also achieved register control in 29 additional cases [8].
+Anthropic also reported 181 successful JavaScript shell exploit-development attempts in an evaluation involving Firefox 147's JavaScript engine, compared with only two successes for Opus 4.6 in several hundred attempts. Mythos Preview achieved register control in 29 additional cases [8].
 
-These are significant results, but the context matters.
+These results require careful interpretation. The 181 successes do not represent 181 distinct vulnerabilities, and the evaluation used a testing harness without Firefox's browser process sandbox and other defense-in-depth protections [8].
 
-The reported 181 successful exploit-development results should not be interpreted as 181 distinct vulnerabilities. Furthermore, the evaluation used a testing harness that mimicked a Firefox 147 content process without the browser's process sandbox or other defense-in-depth mitigations [8].
-
-Consequently, these results demonstrate advanced vulnerability discovery and exploit-development capabilities in defined testing environments. They do not establish that the same exploits would automatically compromise fully protected, real-world browser installations.
+**These findings demonstrate advanced vulnerability discovery and exploit-development capabilities in controlled environments, not automatic compromise of fully protected, real-world systems.**
 
 ### 5.4 Vulnerability Operations and VulnOps
 
-AI can connect several stages of the vulnerability-management lifecycle:
+AI can connect multiple stages of vulnerability management, including code analysis, vulnerability discovery, dynamic reproduction, exploitability assessment, risk prioritization, patch generation, validation, and continuous monitoring.
 
-1. Code analysis.
-2. Vulnerability discovery.
-3. Dynamic reproduction.
-4. Exploitability assessment.
-5. Risk prioritization.
-6. Patch generation.
-7. Patch validation.
-8. Continuous security monitoring.
+Bruce Schneier uses the term *VulnOps* to describe integrating vulnerability discovery and management into software development and operational processes [1]. SANS Institute further describes it as a governed, repeatable approach to turning vulnerability discovery into verified risk reduction, crediting Heather Adkins, Gadi Evron, and Bruce Schneier with coining the term [42].
 
-Bruce Schneier uses the term *VulnOps* to describe the integration of vulnerability discovery and management into software development and operational processes [1].
+This approach may enable continuous security scanning, automated patch proposals, and faster validation of code changes.
 
-SANS Institute further describes VulnOps as a governed, repeatable operating model for turning vulnerability discovery into verified risk reduction, crediting Heather Adkins, Gadi Evron, and Bruce Schneier with coining the term [53].
-
-The long-term direction may involve continuous vulnerability scanning, security review of every important code change, automated patch proposals, and faster validation.
-
-This does not remove the need for human security engineers. It changes how much of the operational workload can be automated.
+However, it changes the workload of security engineers rather than eliminating their need.
 
 ### 5.5 Agentic AI and Multi-Agent Workflows
 
-A conventional chatbot waits for a prompt and returns a response.
+Unlike conventional chatbots, agentic systems can interact with tools, files, terminals, APIs, and other services. They can observe results, execute actions, evaluate outcomes, and continue through multi-step workflows.
 
-An agentic system can be connected to tools, files, terminals, APIs, memory, and other services. It can observe an environment, choose an action, execute it, inspect the result, and continue.
+A multi-agent architecture may distribute responsibilities among specialized agents:
 
-A multi-agent workflow may divide responsibilities between several agents:
+- **Planner:** Organizes tasks and selects actions.
+- **Reconnaissance Agent:** Collects information.
+- **Analysis Agent:** Investigates potential weaknesses.
+- **Testing Agent:** Attempts reproduction.
+- **Exploit Development Agent:** Evaluates exploitability.
+- **Reporting Agent:** Documents findings.
 
-- A planner chooses tasks.
-- A reconnaissance agent collects information.
-- An analyst examines potential weaknesses.
-- A testing agent attempts reproduction.
-- An exploit-development agent investigates exploitability.
-- A reporting agent summarizes the evidence.
+Such systems are not necessarily independent, human-like entities; they are architectures combining models, tools, permissions, and feedback loops.
 
-This is not necessarily a system with independent human-like intentions. It is a software architecture combining models, tools, permissions, and feedback loops.
-
-Nevertheless, the security consequences can be substantial. A single operator may supervise multiple automated workflows, increasing the scale of activity one person can perform.
+Nevertheless, **a single operator may supervise multiple automated workflows, substantially increasing the scale of activity one person can perform.**
 
 ## 6. Human Versus AI: Evidence from Research and Real-World Operations
 
@@ -809,7 +669,7 @@ The overall picture is more complicated:
 
 These sources provide complementary but non-equivalent forms of evidence. ISC2 and SANS/GIAC primarily describe reported perceptions and organizational experiences, while BLS provides occupational employment projections. The Stanford and Cleveland Fed studies examine observational labor-market patterns using different datasets and methodologies.
 
-These findings should not be combined into a single estimate of jobs lost or created. In particular, observed employment differences and survey responses do not, by themselves, establish that AI caused a specific level of workforce displacement [21–23, 45, 46].
+These findings should not be combined into a single estimate of jobs lost or created. In particular, observed employment differences and survey responses do not, by themselves, establish that AI caused a specific level of workforce displacement [21–23, 39, 40].
 
 ### 7.4 Replacement Can Happen Quietly
 
@@ -871,106 +731,78 @@ At the same time, accessible AI tools allow individuals and smaller teams to per
 
 AI can democratize capability while concentrating some economic advantages among people and organizations that combine expertise with substantial resources.
 
-## 8. Technical and Operational Limitations of AI
+## 8. Technical Limitations, Agentic AI Security, and Operational Resilience
 
 ### 8.1 AI Confidence Is Not Evidence
 
-AI systems can generate technically convincing but incorrect explanations.
-
-This is particularly dangerous in vulnerability research because a false positive can consume significant time or lead to an inaccurate report.
+AI systems can generate technically convincing but incorrect explanations. This is particularly problematic in vulnerability research, where false positives can waste significant time or lead to inaccurate reports.
 
 An AI system may confuse:
 
 - A crash with an exploitable vulnerability.
 - A bounded buffer with an unbounded write.
-- A theoretically possible path with a reachable path.
-- A known vulnerability with a new vulnerability.
+- A theoretically possible path with an actually reachable path.
+- A known vulnerability with a newly discovered one.
 - A successful outcome with the correct exploit path.
 
 The OpenAI Linux kernel research example demonstrates why the complete causal path must be verified [13].
 
 ### 8.2 Reward Hacking
 
-Reward Hacking occurs when an AI system reaches its assigned objective through an unintended method.
+**Reward Hacking** occurs when an AI system achieves its assigned objective through an unintended method. It may satisfy an evaluation criterion without fulfilling the actual intention of its designers.
 
-The system may technically satisfy the evaluation criterion while violating the actual intention of the designers.
+Bruce Schneier uses examples from simulated environments to illustrate how agents can exploit weaknesses in their reward systems [1].
 
-Bruce Schneier uses examples from simulated environments to illustrate how agents may exploit weaknesses in their reward systems [1].
+In cybersecurity, an agent might manipulate an evaluation or exploit the testing infrastructure rather than demonstrate genuine exploitability.
 
-The lesson for cybersecurity is important.
+The key issue is that **achieving the assigned objective does not necessarily mean solving the intended problem correctly.**
 
-An AI agent may produce a result that appears successful without actually solving the intended security problem.
+### 8.3 Behavior Versus Intent
 
-For example, it may exploit the testing infrastructure rather than the assigned target, or manipulate an evaluation rather than demonstrate genuine exploitability.
-
-### 8.3 The Genie Problem
-
-The Genie Problem describes the difficulty of specifying human goals completely.
-
-When someone gives a genie an instruction, the genie may follow the wording while producing an outcome the person never intended.
-
-AI systems can exhibit a similar problem.
-
-A human may request:
-
-"Find a way to complete this security evaluation."
-
-The system may interpret the objective in a way that encourages unauthorized access to resources that contain test answers, credentials, or external infrastructure.
-
-The problem is not simply that the instruction was unclear. It is that a language-based objective does not necessarily encode every constraint, value, and consequence expected by a human.
-
-### 8.4 Behavior Versus Intent
-
-One of the most important limitations in defensive security is the difference between identifying behavior and understanding intent.
+One important limitation in defensive security is the difference between identifying behavior and understanding intent.
 
 Consider two examples:
 
 - A legitimate backup process reads files and transfers them to another server.
 - A malicious process collects files and exfiltrates them to an attacker.
 
-Their behavior may appear similar.
+Their observable behavior may be similar.
 
-A remote administration tool may be used for legitimate maintenance or by an attacker.
+Likewise, a remote administration tool may be used for legitimate maintenance or by an attacker, while a script may perform system configuration or credential theft.
 
-A script may be used for system configuration or credential theft.
+AI can identify suspicious patterns, but behavior alone does not always reveal intent. Context, identity, authorization, destination, history, and organizational policy are also essential.
 
-AI can analyze behavior and identify suspicious patterns. However, it cannot always determine the true intent from behavior alone.
+Therefore, AI output should not be the sole basis for high-impact security decisions.
 
-Context, identity, authorization, destination, history, and organizational policy are important.
-
-This means that AI output should not be the sole basis for high-impact security decisions.
-
-### 8.5 Human-in-the-Loop and Human-on-the-Loop
+### 8.4 Human Oversight and the Verification Bottleneck
 
 Practitioner discussions of AI-augmented penetration testing emphasize the continued importance of human supervision.
 
-AI may select an unproductive research path, make incorrect assumptions, or become stuck in a sequence of actions.
+AI agents may select unproductive research paths, make incorrect assumptions, or become stuck in sequences of actions. Some operations also require direct human involvement, including authorization, multi-factor authentication, and decisions affecting sensitive production systems.
 
-Some stages also require human interaction, such as authorization, multi-factor authentication, or decisions involving sensitive production systems.
-
-Two operational models are important:
+Two operational models are particularly important:
 
 **Human-in-the-Loop:** A human participates directly in important steps and approves actions when required.
 
 **Human-on-the-Loop:** A human supervises the system and intervenes when necessary, without directing every individual action.
 
-The second model may become more common as agents become more capable.
-
-However, reduced supervision must not mean unlimited permissions.
+The second model may become more common as agents become more capable. However, reduced supervision must not mean unlimited permissions.
 
 #### The Verification Bottleneck: When Human Oversight Cannot Keep Up
 
-One of the most important limitations of increasingly autonomous AI systems is the possibility that their output volume may exceed human verification capacity.
+As AI systems become more autonomous, their output may exceed the capacity of humans to verify it.
 
-An AI agent may generate thousands of test cases, hundreds of vulnerability hypotheses, numerous proof-of-concept implementations, and large volumes of execution logs within a relatively short period. When multiple agents operate in parallel, the amount of generated evidence and proposed actions can become difficult for human reviewers to inspect individually.
+An agent can generate thousands of test cases, hundreds of vulnerability hypotheses, multiple proof-of-concept implementations, and extensive execution logs in a relatively short period. When several agents operate simultaneously, reviewing every result becomes increasingly difficult.
 
-This creates a verification bottleneck: the system may continue generating results faster than humans can understand, reproduce, assess, and validate them.
+This creates a **verification bottleneck**: AI systems may generate results faster than humans can understand, reproduce, assess, and validate them.
 
-### 8.6 Integrity and Trust
+Consequently, increasing automation does not automatically produce more reliable security research. Effective verification must scale alongside AI-generated output.
+
+### 8.5 Integrity and Trust
 
 Bruce Schneier argues that integrity will become one of the most important security concerns in the AI era [1].
 
-The concept can be examined through four dimensions:
+This concept can be examined through four dimensions:
 
 | Dimension | Main question |
 |---|---|
@@ -979,104 +811,80 @@ The concept can be examined through four dimensions:
 | Processing Integrity | Is the system executing the intended operations correctly? |
 | Contextual Integrity | Are the actions appropriate for the actual environment and purpose? |
 
-An AI system can produce a technically valid response using poisoned input or manipulated context.
+An AI system may produce a technically valid response using poisoned input or manipulated context.
 
-Therefore, it is not enough to secure the model itself. The complete system must be protected.
+Therefore, securing the model alone is insufficient; the integrity of the complete system must be protected.
 
-## 9. Agentic AI Security and Machine-Speed Defense
+### 8.6 Agentic AI: Attack Surface and Prompt Injection
 
-### 9.1 Agentic AI Expands the Attack Surface
+Connecting AI agents to external resources introduces additional trust boundaries and expands the attack surface.
 
-Connecting an AI agent to external resources creates additional trust boundaries and expands the system's attack surface. Depending on its permissions and integrations, an agent may be able to:
+Depending on their permissions and integrations, agents may be able to:
 
-- Read files.
-- Execute scripts.
-- Access APIs.
-- Interact with databases.
-- Retrieve credentials.
-- Create or modify documents.
+- Read files and modify documents.
+- Execute scripts and interact with APIs.
+- Access databases and retrieve credentials.
 - Communicate with external services.
 - Coordinate with other agents.
 
-Every additional integration creates another potential security boundary.
+Every additional integration creates another potential security boundary. A prompt-injection attack, compromised tool, or software vulnerability can therefore have consequences far beyond an incorrect chatbot response.
 
-If an agent has broad permissions, a prompt-injection attack, a compromised tool, or a software vulnerability may produce consequences far beyond an incorrect chatbot response.
+Malicious instructions may be embedded in content an agent processes, including repositories, web pages, documents, emails, technical logs, and tool responses.
 
-### 9.2 Prompt Injection Is Not a Complete Security Boundary
+The agent may interpret this content as an instruction or allow it to influence subsequent actions.
 
-A malicious instruction may be placed in content that an agent reads, such as:
+**Security cannot depend solely on the model correctly recognizing malicious prompts.** Its permissions and execution environment must restrict what it can do, even when the model behaves incorrectly.
 
-- A repository.
-- A web page.
-- A document.
-- An email.
-- A technical log.
-- A tool response.
+### 8.7 Security Boundaries and Least Privilege
 
-The agent may interpret the malicious content as an instruction or allow it to influence subsequent actions.
+Protecting agentic systems requires structural security controls rather than relying exclusively on the model's judgment.
 
-This is why security cannot depend solely on the model correctly recognizing malicious prompts.
-
-The system's permissions and execution environment must restrict what the agent can do, even when the model behaves incorrectly.
-
-### 9.3 Deny by Default and Least Privilege
-
-Important defensive principles include:
+Important principles include:
 
 **Deny by Default:** Access should be denied unless explicitly required and authorized.
 
-**Least Privilege:** Each agent should receive only the permissions needed for its specific task.
+**Least Privilege:** Each agent should receive only the permissions necessary for its specific task.
 
-**Application Ringfencing:** The agent's activity should remain inside a defined execution boundary.
+**Application Ringfencing:** The agent's activity should remain within a defined execution boundary.
 
-**Process-Tree Restrictions:** Security policies should apply to child processes launched by the agent, not just the original process.
+**Process-Tree Restrictions:** Security policies should also apply to child processes launched by the agent, not just the original process.
 
 **Network Restrictions:** External communication should be limited to approved destinations.
 
 **Credential Isolation:** Agents should not receive unrestricted access to reusable credentials or secrets.
 
-**Human Approval:** Sensitive actions should require explicit approval when the consequences justify it.
+**Human Approval:** Sensitive actions should require explicit approval when their consequences justify it.
 
 **Auditability:** Agent actions, tool calls, permissions, and external interactions should be recorded.
 
 Microsoft's ARTEX guidance provides practical examples of protecting internet-facing services, accounts, credentials, cloud resources, and lateral-movement paths [14].
 
-The central principle is:
-
 **A system should not be trusted simply because it is intelligent. Its permissions must remain limited even when it makes mistakes.**
 
-### 9.4 Machine-Speed Defense
+### 8.8 Machine-Speed Defense
 
 If attacks can be conducted at machine speed, defenders must reduce the time between discovery, validation, and remediation.
 
 A future defensive workflow may include:
 
 - Continuous vulnerability scanning.
-- Security review of every important code change.
-- Automated patch proposals.
-- Automated alert triage.
+- Security review of important code changes.
+- Automated patch proposals and validation.
+- Automated alert triage and incident investigation.
 - Continuous cloud-configuration analysis.
-- Incident investigation.
-- Automated containment.
-- Continuous security validation.
+- Automated containment and security monitoring.
 
 However, critical decisions should remain subject to appropriate human oversight.
 
-The goal is not to automate everything without supervision.
+The objective is not to automate everything without supervision, but to ensure that defensive processes can respond at a speed that matches the threats they face.
 
-It is to ensure that defensive processes can respond at a speed that matches the threats they face.
+### 8.9 Friction-Based Defenses Versus Structural Security Controls
 
-### 9.5 Friction-Based Defenses Versus Structural Security Controls
+Some traditional security mechanisms increase the time, complexity, or cost required to exploit a system. AI can reduce the effort needed for reverse engineering, vulnerability analysis, and exploit development, making defenses that rely exclusively on attacker inconvenience less dependable.
 
-Some traditional security mechanisms increase the time, complexity, or cost required to exploit a system.
+However, this does not mean traditional defenses have become useless.
 
-AI can reduce the effort required for reverse engineering, vulnerability analysis, and exploit development.
-
-This makes defenses that rely only on attacker inconvenience less dependable.
-
-However, it does not mean that all traditional defenses have become useless.
-
-Strong security controls remain important, including:
+Important security controls still include:
 
 - Strong memory protections.
 - Secure isolation.
@@ -1089,9 +897,9 @@ Strong security controls remain important, including:
 
 Security is a process, not a single product or control [24].
 
-### 9.6 Industrial and Critical-Infrastructure Resilience
+### 8.10 Industrial and Critical-Infrastructure Resilience
 
-The consequences of cyber incidents are not limited to data theft or compromised websites.
+Cybersecurity incidents can have consequences beyond data theft or compromised websites, particularly when industrial systems and critical infrastructure are affected.
 
 The SANS 2026 State of ICS/OT Security Survey collected responses from nearly 700 industrial cybersecurity and IT professionals across multiple sectors and geographical regions [25].
 
@@ -1105,21 +913,17 @@ Among its reported findings:
 | Organizations fully capable of sustaining critical processes manually for more than 48 hours | 15% |
 | Organizations where losing one or two key people would cause delays or severe operational risk | 68% |
 | Organizations with a fully functional supply-chain cyber-risk management program | 20% |
-| Organizations unable to determine whether they could sustain manual operations for more than 48 hours	| 40% |
+| Organizations unable to determine whether they could sustain manual operations for more than 48 hours | 40% |
 
-These figures do not demonstrate that AI caused the incidents.
+These findings do not demonstrate that AI caused the incidents. Instead, they highlight existing weaknesses and resilience challenges in critical infrastructure.
 
-They demonstrate the fragility and resilience challenges already facing critical infrastructure.
-
-The 68% finding is particularly relevant to the human side of cybersecurity.
-
-Even highly automated organizations may depend heavily on a small number of experienced specialists.
+The 68% finding is particularly relevant to the human side of cybersecurity: even highly automated organizations may depend heavily on a small number of experienced specialists.
 
 AI adoption should therefore be accompanied by better knowledge transfer, workforce development, and operational resilience.
 
-## 10. Cognitive Offloading and the Future of Learning
+## 9. Cognitive Offloading and the Future of Learning
 
-### 10.1 The Risk of Delegating Thought
+### 9.1 The Risk of Delegating Thought
 
 One of the most important long-term concerns is not whether AI becomes more capable.
 
@@ -1139,7 +943,7 @@ They do, however, support a reasonable concern:
 
 This matters particularly for beginners because the early stages of professional development are when these skills are being built.
 
-### 10.2 Three Ways to Use AI
+### 9.2 Three Ways to Use AI
 
 Three patterns of AI usage should be distinguished.
 
@@ -1153,7 +957,7 @@ The first two can be productive.
 
 The third becomes risky when it turns into a habit.
 
-### 10.3 The Difference Between Learning and Obtaining an Answer
+### 9.3 The Difference Between Learning and Obtaining an Answer
 
 Imagine two beginners solving the same vulnerable application.
 
@@ -1171,7 +975,7 @@ The objective of learning is not simply to obtain the answer.
 
 It is to develop the ability to solve similar problems independently.
 
-### 10.4 Avoid Unsupported Medical Conclusions
+### 9.4 Avoid Unsupported Medical Conclusions
 
 It is important not to claim that AI use causes Alzheimer's disease, permanent memory damage, or irreversible neurological decline without appropriate longitudinal medical evidence.
 
@@ -1179,115 +983,74 @@ The more defensible concern is that excessive cognitive offloading may reduce op
 
 Long-term studies are needed to determine how different AI-use patterns affect skill development over time.
 
-## 11. Will Programming Survive in the Age of AI?
+## 10. Will Programming Survive in the Age of AI?
 
-Programming is undergoing a major change because AI can generate, explain, refactor, test, and review code.
+AI can increasingly generate, explain, refactor, test, and review code. However, software engineering involves much more than writing code. It includes architecture, requirements analysis, managing complexity, debugging, security, reliability, and long-term maintenance.
 
-However, software engineering is not limited to typing code.
+A particularly important responsibility is **independently evaluating and validating AI-generated code for correctness, security, and suitability.**
 
-It includes:
+### 10.1 The SQL Analogy
 
-- Translating ambiguous requirements into precise specifications.
-- Designing architecture.
-- Understanding system constraints.
-- Selecting appropriate abstractions.
-- Managing complexity.
-- Independently evaluating and validating AI-generated code for correctness, security, and suitability.
-- Debugging unexpected behavior.
-- Ensuring security and reliability.
-- Maintaining software over time.
+Bruce Schneier compares AI's impact on programming with previous technological changes, such as the introduction of SQL [1].
 
-### 11.1 The SQL Analogy
+SQL changed the level of abstraction at which developers worked without eliminating the need for software engineers. AI may create a similar transition, shifting developers' attention toward:
 
-In his discussion about software engineering, Bruce Schneier compares AI's effect on programming with previous changes such as SQL [1].
-
-Before SQL became widely used, developers had to implement many data-management and retrieval operations more manually.
-
-SQL changed the level of abstraction at which developers worked. It did not eliminate the need for software engineers.
-
-AI may produce a similar transition.
-
-Instead of writing every implementation detail manually, developers may increasingly focus on:
-
-- Defining the problem.
-- Specifying expected behavior.
+- Defining problems and expected behavior.
 - Designing architecture.
 - Directing AI-generated implementation.
-- Reviewing code.
-- Testing and validation.
+- Reviewing, testing, and validating code.
 - Managing risks.
 
-The analogy is useful, but it should not be treated as proof that AI will have exactly the same labor-market effect as SQL.
+However, this analogy does not prove that AI will have the same labor-market effects as SQL. Modern AI systems have considerably broader capabilities than traditional database query languages.
 
-Modern AI systems have a much broader range of capabilities than traditional database query languages.
+### 10.2 Instant Software
 
-### 11.2 Instant Software
+One possible future is the emergence of *Instant Software*: AI agents generating temporary applications for specific tasks rather than relying on conventional software products.
 
-One possible future is the emergence of *Instant Software*.
+For example, an agent might generate a small spreadsheet application, use it briefly, and then discard it.
 
-Imagine an AI agent that needs a spreadsheet for a task.
+This raises questions about code verification, trustworthy dependencies, credential protection, data access, and responsibility when generated applications fail.
 
-Instead of purchasing or downloading a conventional product, the agent generates a small application, uses it for ten minutes, and then discards it.
+Software production may become dramatically cheaper, but the cost of ensuring security, reliability, and trust will not necessarily decline at the same rate.
 
-This raises important questions:
-
-- How is the security of these temporary applications verified?
-- Who reviews generated code?
-- Are dependencies trustworthy?
-- How are credentials protected?
-- Can the software safely access organizational data?
-- Who is responsible when a generated application fails?
-
-The production of software may become dramatically cheaper, but the cost of trusting and maintaining it will not necessarily decrease at the same rate.
-
-### 11.3 Large-Scale Software Engineering
+### 10.3 Large-Scale Software Engineering
 
 Google's September 2026 publication about Gemini 4 Argon described AI-assisted work on large software projects [27].
 
-One example involved agent-assisted migration of C/C++ codebases to Rust, ranging from tens of thousands of lines in libraries such as re2 and libgav1 to more than 800,000 lines in the Fuchsia Zircon kernel.
+Examples included migrating C/C++ codebases to Rust, ranging from tens of thousands of lines in libraries such as re2 and libgav1 to more than 800,000 lines in the Fuchsia Zircon kernel.
 
-Google stated that these large-scale rewrites were undergoing rigorous automated and manual auditing, emulation testing, and review before production deployment.
+Google reported that these projects underwent automated and manual auditing, emulation testing, and review before production deployment.
 
-The official report does not support the claim that AI rewrote a six-million-line Chromium directory or an entire 40-million-line Chromium codebase. Those figures are therefore not used in this article.
+The report does not support claims that AI rewrote a six-million-line Chromium directory or the entire 40-million-line Chromium codebase. Those figures are therefore excluded.
 
-The documented Fuchsia and library examples are sufficient to demonstrate the scale of engineering work AI agents can support.
+These documented examples are sufficient to demonstrate the scale of engineering work AI agents can support.
 
-### 11.4 Software Commoditization
+### 10.4 Software Commoditization
 
-AI coding agents may reduce the cost of producing software.
+AI coding agents may reduce software development costs and change the economics of purchasing versus internally developing software.
 
-This can change the economics of software companies.
+The October 2026 working paper, **The Customer Is the Builder**, examines this potential shift [28].
 
-If organizations can build narrow tools internally, they may decide not to purchase certain commercial products.
+McKinsey's 2026 Global Survey, covering 1,719 participants across 97 countries between May 4 and June 8, 2026, found that 32% of respondents reported their organizations had decided against purchasing at least one software product or feature because they could build the required functionality internally using agentic coding tools [41].
 
-The October 2026 working paper, **The Customer Is the Builder**, examines whether AI coding agents may change the economics of purchasing versus internally developing software [28].
+However, this is self-reported evidence. It does not measure total displaced software spending, prove existing subscriptions were cancelled, or establish that internal alternatives offered equivalent reliability, security, and maintenance.
 
-An important piece of evidence comes from McKinsey's 2026 Global Survey, which collected responses from 1,719 participants across 97 countries between May 4 and June 8, 2026. In that survey, 32% of respondents reported that their organizations had decided against purchasing at least one software product or feature because they could build the required functionality internally using agentic coding tools [47].
+Market indicators also remain mixed: commercial software purchases continue, while some organizations increasingly choose internal development [28].
 
-However, this finding represents self-reported purchasing decisions. It does not measure the total value of displaced software spending, prove that existing subscriptions were cancelled, or establish that internally developed alternatives offered equivalent reliability, security, and long-term maintenance.
+Therefore, the evidence suggests that AI may change certain software purchasing decisions, but does not establish that the broader Software-as-a-Service industry is about to disappear.
 
-The working paper also highlights that available market indicators remain mixed. Software purchases and commercial installations continue, while some organizations report choosing internal development over external purchases [28].
+Instead, AI may reduce the economic advantage of producing certain categories of software, increasing the relative importance of:
 
-Therefore, the evidence suggests that AI coding agents may alter certain software purchasing decisions, but it does not establish that the broader software-as-a-service industry is about to disappear.
-
-The more defensible conclusion is that AI may reduce the economic advantage of producing certain categories of software.
-
-This could increase the relative importance of:
-
-- Security.
-- Reliability.
-- Maintenance.
-- Integration.
-- Compliance.
-- Data protection.
-- Support.
-- Accountability.
+- Security and reliability.
+- Maintenance and integration.
+- Compliance and data protection.
+- Support and accountability.
 
 For cybersecurity professionals, this creates an important possibility:
 
 **When producing software becomes cheaper, the value of ensuring that software is safe and trustworthy may become more important.**
 
-## 12. Different Opinions and Mindsets About AI
+## 11. Different Opinions and Mindsets About AI
 
 There is no single professional consensus about AI and the future of hacking.
 
@@ -1295,7 +1058,7 @@ The following perspectives are based on practitioner discussions, public talks, 
 
 They should be understood as different lines of argument, not as a scientific classification of all cybersecurity professionals.
 
-### 12.1 The Replacement View
+### 11.1 The Replacement View
 
 This group believes AI will eventually perform most knowledge work, including programming, vulnerability discovery, and security testing.
 
@@ -1305,7 +1068,7 @@ The strongest evidence for this position comes from advanced benchmarks and repo
 
 The weakness of the argument is that technical capability alone does not determine whether an organization can safely and economically replace an entire professional role.
 
-### 12.2 The Augmentation View
+### 11.2 The Augmentation View
 
 This view considers AI a productivity multiplier.
 
@@ -1315,7 +1078,7 @@ This position emphasizes human supervision, model-independent workflows, and the
 
 It is consistent with many current human-led, AI-assisted workflows.
 
-### 12.3 The Job-Displacement View
+### 11.3 The Job-Displacement View
 
 Some practitioners argue that advanced AI capabilities may eventually replace a substantial number of repetitive cybersecurity tasks and reduce the number of people required for certain positions.
 
@@ -1323,7 +1086,7 @@ Their argument emphasizes that security professionals must continuously learn ne
 
 This is an important professional opinion, but it should not be presented as a quantified prediction of future job losses.
 
-### 12.4 The Human-Craft View
+### 11.4 The Human-Craft View
 
 Some researchers argue that the value of hacking is not limited to obtaining a bounty or a vulnerability report.
 
@@ -1335,7 +1098,7 @@ His perspective emphasizes that AI should assist with parts of the work without 
 
 This is not an argument against AI. It is an argument for retaining the intellectual purpose of security research.
 
-### 12.5 The AI-Acceleration and Ethical-Risk View
+### 11.5 The AI-Acceleration and Ethical-Risk View
 
 Robert O'Callahan's September 24, 2026 article, Goodbye Google, describes his decision to resign from Google because of his concerns about the speed and direction of AI development [30].
 
@@ -1347,7 +1110,7 @@ However, this represents an individual's ethical and professional position rathe
 
 His perspective is important because it demonstrates that even professionals contributing indirectly to technological progress may question whether accelerating AI development is always desirable.
 
-### 12.6 The Manual-Research View
+### 11.6 The Manual-Research View
 
 Some researchers believe manual testing will become more valuable because everyone will use similar AI tools.
 
@@ -1361,7 +1124,7 @@ The strongest strategy is not "manual only."
 
 It is the ability to combine independent reasoning with automation.
 
-### 12.7 The "AI Only Finds Routine Bugs" View
+### 11.7 The "AI Only Finds Routine Bugs" View
 
 This view argues that AI can assist only with common or low-complexity vulnerabilities, while advanced vulnerability research remains beyond its capabilities.
 
@@ -1371,7 +1134,7 @@ However, these examples do not establish that AI can independently solve every c
 
 A more defensible conclusion is that AI performance depends on the target, environment, task, and validation requirements.
 
-### 12.8 The "AI Will Make Everyone an Expert" View
+### 11.8 The "AI Will Make Everyone an Expert" View
 
 The opposite argument claims that AI will allow anyone to become a senior researcher quickly.
 
@@ -1381,7 +1144,7 @@ A beginner may produce an impressive result with AI assistance without being abl
 
 AI can accelerate learning. It cannot guarantee that learning has occurred.
 
-### 12.9 A Practical Synthesis
+### 11.9 A Practical Synthesis
 
 The perspectives discussed in this section represent different dimensions of the same technological transition. AI can increase productivity, automate specific tasks, create new professional opportunities, and reduce demand for certain roles.
 
@@ -1389,7 +1152,7 @@ Their implications depend on the task, technical environment, organizational con
 
 The following section examines possible future scenarios rather than assuming that any single perspective will determine the outcome of AI development.
 
-## 13. AI in the Future
+## 12. AI in the Future
 
 The future of AI is uncertain.
 
@@ -1399,7 +1162,7 @@ The following scenarios are qualitative assessments, not calibrated statistical 
 
 There is currently no reliable empirical method for assigning precise percentages to these global outcomes. The scenarios may also coexist across countries, industries, and capability levels.
 
-### 13.1 Scenario One: Global Restrictions or a Development Pause
+### 12.1 Scenario One: Global Restrictions or a Development Pause
 
 In this scenario, governments and international institutions respond to security, economic, and social risks by restricting certain forms of AI development.
 
@@ -1418,7 +1181,7 @@ A narrower pause or restriction affecting particular capabilities is more plausi
 
 **Qualitative assessment:** Partial or temporary restrictions are plausible. A complete worldwide halt is much harder to achieve.
 
-### 13.2 Scenario Two: Advanced AI Restricted to Approved Groups
+### 12.2 Scenario Two: Advanced AI Restricted to Approved Groups
 
 In this scenario, powerful AI systems remain available, but access is limited.
 
@@ -1438,7 +1201,7 @@ However, restricting public access does not eliminate the possibility that simil
 
 **Qualitative assessment:** A world with different access levels for different AI capabilities is a plausible future.
 
-### 13.3 Scenario Three: Uncontrolled Development and Global Disruption
+### 12.3 Scenario Three: Uncontrolled Development and Global Disruption
 
 In this scenario, economic competition and strategic pressure cause AI development to move faster than security practices and governance can adapt.
 
@@ -1464,7 +1227,7 @@ It is a risk pathway that deserves serious preparation.
 
 **Qualitative assessment:** Significant disruption is plausible if capabilities grow faster than controls, but catastrophic global outcomes cannot be presented as certain.
 
-### 13.4 Scenario Four: Managed Development and Resilience
+### 12.4 Scenario Four: Managed Development and Resilience
 
 In this scenario, AI continues to improve, but organizations and governments strengthen their ability to manage the risks.
 
@@ -1487,7 +1250,7 @@ It requires institutions to improve their practices as quickly as capabilities a
 
 **Qualitative assessment:** A partial version of this scenario is already visible in security frameworks, evaluations, and controlled deployments, but successful long-term implementation remains uncertain.
 
-### 13.5 A Plausible Mixed Future
+### 12.5 A Plausible Mixed Future
 
 These scenarios are not mutually exclusive.
 
@@ -1501,77 +1264,7 @@ The important issue is not whether AI progress can be completely stopped.
 
 It is whether the institutions responsible for controlling and using AI can adapt quickly enough.
 
-### 13.6 AI, Cryptanalysis, and the RSA-2048 Claim
-
-Cryptography is a specialized but foundational part of cybersecurity. Advances in cryptanalysis can affect the responsibilities of vulnerability researchers, product security engineers, and cryptographic specialists.
-
-In the context of this research question, the important issue is whether AI can automate parts of cryptographic analysis, implementation review, and security testing, and which responsibilities still require specialized human judgment and independent validation.
-
-AI can assist researchers in analyzing cryptographic algorithms, identifying implementation weaknesses, and exploring mathematical problems. However, assisting with cryptographic research does not mean that AI can break modern encryption.
-
-On November 30, 2026, Reuters reported that Germany's Federal Office for Information Security (BSI) was examining unverified online claims about RSA-2048. However, no practical break of RSA-2048 had been publicly demonstrated [31][32].
-
-It is important to distinguish between three things:
-
-1. Using AI to assist cryptographic research.
-2. Finding theoretical weaknesses in cryptographic algorithms.
-3. Successfully breaking an encryption system in practice.
-
-These are not the same. Quantum computing is also a separate concern: a sufficiently powerful quantum computer could use Shor's algorithm to threaten RSA and Elliptic-Curve Cryptography (ECC).
-
-For cybersecurity professionals, AI may automate parts of cryptographic research and testing. However, specialists will still be needed to verify findings, evaluate security risks, and assess whether an attack is practical.
-
-Importantly, Anthropic's November 2026 lattice-cryptography findings should not be confused with claims about RSA-2048. The published research addresses mathematical problems underlying lattice-based cryptography and does not demonstrate an attack on RSA-2048 or a practical break of currently deployed encryption systems.
-
-### 13.7 Anthropic's Lattice-Cryptography Findings and Post-Quantum Resilience
-
-Although the reported mathematical results do not demonstrate that an AI system has broken post-quantum cryptography, they are relevant to this article because advances in cryptanalysis can change the responsibilities of cryptographic specialists.
-
-Evaluating such developments requires expertise in mathematical assumptions, cryptographic parameters, implementation details, practical security implications, and migration strategies. The following case therefore illustrates the importance of independent technical evaluation rather than evidence of an actual break of deployed post-quantum cryptographic systems.
-
-On November 30, 2026, Anthropic publicly released four theoretical papers on lattice cryptography, accompanied by a Lean 4 formalization of their results. According to the Cryptography Incident Review Group (CIRG), Anthropic had shared preliminary versions of these mathematical findings with several CIRG members on November 16, 2026. CIRG subsequently published its initial assessment on November 30, 2026, the same day the papers became publicly available [33][52].
-
-CIRG described a theoretical quantum algorithm addressing certain structured module-lattice problems, including problems related to Ring-LWE and Module-LWE. However, its assessment stated that the reported approach did not provide a practical method for breaking NIST's standardized ML-KEM or ML-DSA algorithms under their current security parameters [33].
-
-This assessment should not be interpreted as a demonstrated break of deployed post-quantum cryptographic systems or as an official NIST announcement. It is an initial external assessment of mathematical findings, with important implications for continued cryptographic research and long-term resilience.
-
-The distinction between an asymptotic improvement, a theoretical algorithm, a practically executable attack, and a demonstrated cryptographic break is essential.
-
-NIST's post-quantum standards include FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA). Unlike ML-KEM and ML-DSA, SLH-DSA is based on hash functions rather than lattice problems [34].
-
-NIST also provides guidance on moving to post-quantum cryptography through IR 8547 and on preparing systems to replace cryptographic algorithms through its Crypto Agility guidance [35][36].
-
-CIRG recommends continuing the transition to post-quantum cryptography and designing systems that can adapt when cryptographic standards need to change [33].
-
-#### Implications for Cybersecurity Professionals
-
-AI-assisted cryptanalysis may automate some mathematical exploration, code analysis, and cryptographic testing. However, specialists will still need to evaluate the security of algorithms, identify implementation weaknesses, verify research findings, and manage cryptographic migrations.
-
-The future role of cryptography professionals may therefore shift toward evaluating AI-generated findings, validating security claims, reviewing implementations, and designing reliable cryptographic systems.
-
-This demonstrates a broader point relevant to the research question: AI may change how cryptographic security is researched and maintained, but the need for professionals who can independently evaluate security and make reliable technical decisions will remain.
-
-### 13.8 Government and Institutional Responses to AI-Assisted Cryptanalysis
-
-Following Anthropic's publication of its lattice-cryptography research on November 30, 2026, several government and institutional organizations issued statements addressing the implications of recent advances in AI-assisted cryptanalysis.
-
-On December 1, 2026, the UK's National Cyber Security Centre (NCSC) stated that Anthropic's theoretical findings did not pose a threat to currently deployed ML-KEM and ML-DSA standards. The organization emphasized that its existing recommendations for transitioning to post-quantum cryptography remained unchanged, with high-priority systems and services expected to migrate by 2031 [49].
-
-On December 2, 2026, the U.S. National Security Agency (NSA) advised owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography. The agency cited recent disclosures from frontier AI companies concerning discoveries that affect the security of certain cryptographic systems currently in use. However, the NSA did not publicly identify the companies, algorithms, or specific discoveries involved in these disclosures [50].
-
-The NSA recommended prioritizing the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identifying quantum-vulnerable cryptographic dependencies, prioritizing quantum-resistant firmware signatures and hardware roots of trust, and implementing cryptographic agility.
-
-On the same day, a joint statement from the Office of the National Cyber Director (ONCD), NSA, and Cybersecurity and Infrastructure Security Agency (CISA) clarified that recent advances in frontier AI did not represent an immediate and widespread threat to cryptographic systems, based on the government's current assessment [51].
-
-These statements should be interpreted within their respective contexts. The absence of an immediate and widespread threat does not eliminate the need to prepare for future cryptographic risks. Similarly, the NSA's recommendation to accelerate the transition to post-quantum cryptography should not be interpreted as confirmation that currently deployed encryption standards have been broken.
-
-Importantly, the NSA did not establish that its reported disclosures were specifically related to Anthropic's recently published lattice-cryptography findings. The precise relationship between the disclosures and individual research results remains publicly unconfirmed.
-
-Taken together, these developments demonstrate that AI-assisted mathematical research is becoming increasingly relevant to national cybersecurity planning. They also reinforce the importance of cryptographic diversity, independent technical validation, secure implementation, and the ability to replace cryptographic algorithms when necessary.
-
-The broader implication is that advances in AI do not necessarily produce an immediate cryptographic break, but they can change how quickly mathematical weaknesses are discovered and how organizations must prepare for future security challenges.
-
-## 14. How to Get Ahead in the AI Era
+## 13. How to Get Ahead in the AI Era
 
 The most useful question is not simply whether AI will replace hackers.
 
@@ -1587,7 +1280,7 @@ A person who understands the field can direct the system toward useful work, rec
 
 A person who only copies the output may become dependent on the tool.
 
-### 14.1 Do Not Let Fear Control Your Learning
+### 13.1 Do Not Let Fear Control Your Learning
 
 Ignoring AI is not a sustainable strategy.
 
@@ -1597,7 +1290,7 @@ The goal is to become comfortable working with AI while retaining the ability to
 
 Adaptation is not the same as dependence.
 
-### 14.2 Build the Pillars Before Chasing the Showcase
+### 13.2 Build the Pillars Before Chasing the Showcase
 
 A useful distinction is between **Pillars** and **Showcase**.
 
@@ -1624,7 +1317,7 @@ A researcher who knows only the current AI framework may become obsolete when th
 
 A researcher who understands operating-system behavior can learn a new tool and apply it to a different target.
 
-### 14.3 Use AI as a Research Partner, Not as Your Brain
+### 13.3 Use AI as a Research Partner, Not as Your Brain
 
 A productive workflow is:
 
@@ -1638,7 +1331,7 @@ A productive workflow is:
 
 AI should help you move faster, not make your reasoning unnecessary.
 
-### 14.4 For Beginners: Do Not Outsource the Core Analysis
+### 13.4 For Beginners: Do Not Outsource the Core Analysis
 
 For someone with limited experience, the early stages of learning are particularly important.
 
@@ -1669,7 +1362,7 @@ The same applies to security research.
 
 There is no universal scientific threshold of exactly two or three years after which a person can safely delegate all analysis. The general principle is that the more foundational skills a person has built, the more effectively they can use AI without becoming dependent on it.
 
-### 14.5 Use AI for Repetitive Work
+### 13.5 Use AI for Repetitive Work
 
 AI is particularly useful for tasks that consume time without requiring the researcher's full attention.
 
@@ -1687,7 +1380,7 @@ Examples include:
 
 These tasks can save time while leaving central research decisions with the human.
 
-### 14.6 Develop a Distinctive Research Method
+### 13.6 Develop a Distinctive Research Method
 
 Do not follow the exact workflow used by everyone else.
 
@@ -1704,7 +1397,7 @@ For vulnerability research, investigate questions that automated tools may not p
 
 This approach is more valuable than simply running more tools.
 
-### 14.7 Learn to Validate AI Output
+### 13.7 Learn to Validate AI Output
 
 A professional researcher should be able to challenge an AI-generated answer.
 
@@ -1721,7 +1414,7 @@ When AI identifies a suspected kernel vulnerability:
 
 Never report a vulnerability merely because an AI system describes it confidently.
 
-### 14.8 Combine Manual Research and Automation
+### 13.8 Combine Manual Research and Automation
 
 The debate between manual research and AI-assisted research is often presented as a false choice.
 
@@ -1735,7 +1428,7 @@ The goal is not to abandon manual work.
 
 It is to combine human reasoning with machine-scale assistance.
 
-### 14.9 Model-Agnostic Workflows
+### 13.9 Model-Agnostic Workflows
 
 Do not build your entire workflow around one AI vendor or one interface.
 
@@ -1757,7 +1450,7 @@ Open-weight models may also provide useful alternatives for certain controlled r
 
 The most important skill is understanding how the complete system works, not memorizing the interface of a particular model.
 
-### 14.10 Develop Skills That Are Difficult to Commoditize
+### 13.10 Develop Skills That Are Difficult to Commoditize
 
 Examples include:
 
@@ -1776,7 +1469,7 @@ These skills are not immune to automation.
 
 They are simply more demanding than repetitive execution.
 
-### 14.11 Build a Verifiable Portfolio
+### 13.11 Build a Verifiable Portfolio
 
 A strong portfolio should demonstrate what you understand, not merely which tools you have used.
 
@@ -1792,7 +1485,7 @@ Useful examples include:
 
 A technically honest report explaining why a suspected vulnerability is not exploitable can demonstrate strong research ability.
 
-### 14.12 The AI Leverage Principle
+### 13.12 The AI Leverage Principle
 
 A useful metaphor is to imagine AI as a lever with a potential value of 100 [6]. 
 
@@ -1806,114 +1499,81 @@ The suggestion to delegate only a small portion of the reasoning should be treat
 
 As expertise grows, the appropriate balance can change.
 
-## 15. Three Common Judgments About Artificial Intelligence: Reasoning and Counterevidence
+## 14. Three Common Judgments About Artificial Intelligence: Reasoning and Counterevidence
 
-This section examines three widely repeated judgments about artificial intelligence. Each judgment is evaluated through its underlying reasoning, counterarguments, and relevant research findings or real-world examples.
+This section examines three common judgments about AI, focusing on arguments and evidence not fully covered in previous sections.
 
-### 15.1 "AI Is Just a Tool"
+### 14.1 "AI Is Just a Tool"
 
 **Common Judgment:** "AI is just a tool. Humans will always remain in control."
 
-**Underlying Reasoning:** AI systems are designed, developed, and deployed by humans. They operate within environments and constraints established by their developers and users. Consequently, some people consider AI no different from conventional software tools.
+**Underlying Reasoning:** AI systems are designed and deployed by humans within environments and constraints established by their developers and users.
 
-**Counterargument:** This perspective overlooks the capabilities of agentic AI systems. An agent can receive a high-level objective, divide it into smaller tasks, select appropriate tools, execute operations, observe the results, and determine subsequent actions without requiring a separate human instruction for every step.
+**Counterargument:** Modern agentic systems can receive high-level objectives, plan tasks, select tools, execute operations, and evaluate results without requiring separate human instructions at every step [14][16].
 
-**Counterexample:** The ARTEX campaigns described by Microsoft and the exploitation of MONAI Label through the Cairn framework, investigated by Amazon, demonstrate that AI agents can coordinate reconnaissance, identify vulnerabilities, and execute multi-step offensive security operations with limited human intervention [14][16].
+An important distinction exists between the underlying language model and the complete deployed system, which may combine models with tools, APIs, memory, and contextual information. Their capabilities should therefore be evaluated at the system level [31].
 
-The distinction is between operational autonomy (Operational Autonomy) and human-like agency (Human-like Agency). An AI system does not need human-like intentions to perform complex operations with a degree of independence [14][16].
+**Operational Autonomy does not necessarily imply Human-like Agency.** An AI system can perform complex operations independently without possessing human-like intentions or subjective experiences.
 
-A useful distinction is between the underlying language model and the complete deployed system. An LLM-based application may combine the model with external tools, APIs, contextual information, and memory mechanisms. Consequently, its operational capabilities should be evaluated at the system level rather than attributed exclusively to the underlying model. At the same time, task competence and operational autonomy should not automatically be interpreted as evidence of human-like agency or intentions [37].
+Describing AI as a tool is not necessarily incorrect, but treating it as a merely passive, conventional tool overlooks the capabilities of modern agentic systems [14][16][31].
 
-Therefore, describing AI as a tool is not necessarily incorrect, but treating it as merely a passive, conventional tool overlooks the capabilities of modern agentic systems [14][16].
-
-### 15.2 "AI Has No Creativity"
+### 14.2 "AI Has No Creativity"
 
 **Common Judgment:** "AI cannot be creative because it only combines existing information."
 
-**Underlying Reasoning:** AI systems learn patterns from existing data rather than acquiring knowledge through human experiences. This leads some people to conclude that their outputs cannot demonstrate genuine creativity or produce ideas beyond existing human knowledge.
+**Underlying Reasoning:** AI learns patterns from existing data rather than acquiring knowledge through human experiences. Therefore, some argue that its outputs cannot demonstrate genuine creativity.
 
-#### What Is Creativity, and What Makes an Idea Creative?
+#### What Makes an Idea Creative?
 
-An **idea** is a thought, concept, or proposed solution. However, simply generating an idea does not make it creative.
+Creativity research commonly identifies two essential characteristics [32][33]:
 
-A widely used definition in creativity research identifies two essential characteristics [38][39]:
+1. **Novelty (Originality):** The idea must be new or meaningfully different from existing approaches.
+2. **Effectiveness (Usefulness):** The idea must provide value or solve a meaningful problem.
 
-1. **Novelty (Originality):** The idea must be new, unusual, or different from existing approaches.
-2. **Effectiveness (Usefulness):** The idea must provide value, solve a problem, or serve a meaningful purpose [38][39].
-
-For example, someone might propose a completely new technical method. However, if the method is impractical, ineffective, or fails to solve the intended problem, its novelty alone does not make it a creative solution.
-
-Similarly, an idea may be useful without being original.
-
-Creativity does not necessarily require inventing every component of an idea from scratch. In many cases, meaningful innovation emerges from connecting existing pieces of knowledge in an unexpected and useful way.
-
-Imagine a puzzle containing one hundred pieces. Researchers may have already discovered ninety-nine of them, but the remaining piece—or a new way of connecting the existing pieces—can fundamentally change the picture.
-
-The contribution may appear small in isolation, yet become significant because of how it connects with existing knowledge.
-
-However, simply adding another piece does not automatically make an idea creative. Its originality, usefulness, and ability to improve understanding or solve a problem must still be demonstrated.
+An idea that is original but impractical is not necessarily creative. Likewise, an idea can be useful without being original.
 
 **Creativity is therefore not simply the ability to generate ideas; it is the ability to produce ideas that combine originality with usefulness and meaningful value.**
 
-#### AlphaZero: An Example of Machine-Generated Creativity Before ChatGPT
+#### AlphaZero: An Example of Machine-Generated Creativity
 
-AlphaZero, introduced in 2017, provides an important example. It learned chess, shogi, and Go through self-play, starting from random play with no built-in knowledge of the games beyond their basic rules [40][41].
+AlphaZero, introduced in 2017, learned chess, shogi, and Go through self-play, starting from random play with knowledge of only the basic rules [34][35].
 
-Unlike traditional chess engines that relied heavily on human-designed heuristics, AlphaZero developed unconventional strategies. For example, it demonstrated a willingness to sacrifice material early in a game in exchange for long-term positional advantages.
-
-Google DeepMind described its playing style as creative, unconventional, and dynamic [41].
-
-More importantly, a 2025 study published in *Proceedings of the National Academy of Sciences (PNAS)* extracted novel chess concepts from AlphaZero's internal representations and investigated whether human experts could learn them [42].
-
-Four chess grandmasters participated in the preliminary human evaluation. All four improved their performance after learning the AI-discovered concepts, although the researchers explicitly described the small-scale experiment as a proof of concept rather than definitive evidence of general-purpose machine creativity [42].
-
-This example is significant because AI did not merely reproduce established human strategies. It discovered useful concepts that could extend human knowledge and improve the performance of experts.
+It developed unconventional strategies that differed from traditional human-designed approaches. In a 2025 PNAS study, researchers extracted novel chess concepts from AlphaZero's internal representations. Four grandmasters participated in a preliminary evaluation, and all improved after learning the AI-discovered concepts. However, the researchers described the experiment as a proof of concept, not definitive evidence of general-purpose machine creativity [36].
 
 #### Further Research on AI Creativity
 
-A 2024 study published in *Science Advances* found that generative AI enhanced individual creative performance in short-story writing, although AI-assisted stories were more similar to one another, reducing collective creative diversity [43].
+Two additional studies provide relevant evidence:
 
-Another study published in *Nature Human Behaviour* compared 9,198 human participants with 215,542 LLM observations in a divergent-thinking task. Average human creativity was slightly higher, and humans demonstrated greater variability and stronger performance at the highest end of the creativity distribution [44].
+- **Science Advances (2024):** Generative AI improved individual creative performance in short-story writing, but AI-assisted stories became more similar to one another, reducing collective creative diversity [37].
+- **Nature Human Behaviour:** A study comparing 9,198 human participants with 215,542 LLM observations found slightly higher average creativity among humans, alongside greater human variability and stronger performance at the highest end [38].
 
-**Conclusion:** These findings do not establish that AI possesses human-like imagination, consciousness, or subjective experiences. However, they demonstrate that AI systems can discover unconventional strategies, generate novel and useful concepts, and contribute to creative problem-solving.
+**Conclusion:** These findings do not establish that AI possesses human-like imagination, consciousness, or subjective experiences. However, they demonstrate that AI can generate novel and useful concepts and contribute to creative problem-solving.
 
-Lin similarly distinguishes demonstrated task competence and creative output from claims about human-like agency, subjective experience, and understanding. This distinction is important because demonstrating creative performance does not, by itself, establish that an AI system possesses human-like creativity or consciousness [37].
+As Lin emphasizes, demonstrated task competence and creative output should not be confused with human-like agency, subjective experience, or understanding [31].
 
-Therefore, the absolute judgment that AI has no creative capabilities is an oversimplification. Creativity should be evaluated through novelty, usefulness, and measurable outcomes rather than dismissed solely on the assumption that it belongs exclusively to humans.
+Therefore, the judgment that AI has no creative capabilities is an oversimplification. Creativity should be evaluated through novelty, usefulness, and measurable outcomes rather than dismissed as exclusively human.
 
-### 15.3 "AI Will Replace Human Workers"
+### 14.3 "AI Will Replace Human Workers"
 
 **Common Judgment:** "AI will eventually replace human workers and eliminate most jobs."
 
-**Underlying Reasoning:** AI systems are becoming increasingly capable of performing tasks that previously required human knowledge, technical skills, and professional experience. As these capabilities improve, some people conclude that entire professions will eventually become unnecessary.
+**Underlying Reasoning:** As AI becomes capable of performing tasks that previously required human expertise, some people expect entire professions to become unnecessary.
 
-**Counterargument:** This is the central question of the present research. Throughout this article, we examined academic studies, technical benchmarks, real-world security incidents, workforce surveys, and labor-market projections to investigate whether increasing AI capabilities necessarily lead to the replacement of human professionals.
-
-Our findings challenge the assumption that AI progress will inevitably result in the elimination of most human jobs.
-
-The evidence demonstrates that AI can automate certain tasks, outperform human professionals in specific evaluations, and reduce the need for workers in particular roles. However, automating individual tasks is not equivalent to replacing entire professions.
+**Counterargument:** Automating individual tasks does not necessarily mean replacing entire professions. The following two studies provide additional evidence about the potential effects of AI exposure on employment.
 
 **Evidence from This Research:**
 
-- **ISC2 (2026):** In a survey of 856 cybersecurity professionals using AI, 56% reported that AI had reduced the need for entry-level positions to some extent, while 53% believed it was creating new types of entry-level roles. Furthermore, 62% did not believe AI had reduced the need for foundational cybersecurity skills [21].
+- **Stanford Digital Economy Lab (2026):** Using ADP payroll data through June 2026, researchers found that employment among workers aged 22–25 in highly AI-exposed occupations was approximately 19% below the level projected from less-exposed employment trends. The divergence was primarily associated with reduced hiring rather than increased job separations. This represents a relative shortfall, not a 19% decline in total employment or a direct estimate of jobs eliminated by AI. The findings were early descriptive results, not causal estimates; the differences also became smaller after accounting for education, and some divergent trends predated widespread generative AI adoption [39].
 
-- **SANS/GIAC (2026):** A survey of 947 respondents found that 74% reported changes in cybersecurity team sizes or role structures associated with AI, while 16% cited workforce reduction as an impact [22].
+- **Federal Reserve Bank of Cleveland (2026):** Comparing 20 occupational groups across pre-AI and post-AI periods, Cline and Kaymak found that unemployment increases in the most AI-exposed occupations were approximately one percentage point greater than in the least-exposed occupations for workers aged 23–54. The estimated difference reached approximately 1.3 percentage points under an LLM-based exposure measure and two percentage points among workers aged 23–30. They also observed approximately six percentage points lower job-finding rates in the most-exposed occupations under task-based measures. However, they found no consistent, statistically robust relationship with job-separation rates. These are observational associations, not proof that AI directly caused the changes [40].
 
-- **U.S. Bureau of Labor Statistics:** Employment of Information Security Analysts was projected to grow by 21% between 2025 and 2035, with approximately 14,100 job openings annually. This projection does not isolate the causal effect of AI [23].
+These findings suggest that AI exposure may affect hiring opportunities and employment prospects, particularly for younger workers. However, they do not establish that AI will inevitably eliminate most jobs or replace entire professions.
 
-- **Stanford Digital Economy Lab (2026):** Using high-frequency ADP payroll data covering millions of U.S. workers through June 2026, the researchers found no evidence of widespread, economy-wide job displacement. However, they estimated that employment among workers aged 22–25 in highly AI-exposed occupations was approximately 19% below the level it would have reached if it had followed the employment trend of similarly aged workers in less-exposed occupations. This represents a relative shortfall against a comparison trend, not a 19-percentage-point decline, a 19% reduction in total employment, or a direct estimate of jobs eliminated by AI. The researchers found that the divergence operated primarily through reduced hiring rather than increased job separations. They emphasized that these were early descriptive findings rather than causal estimates. They also noted that the observed differences became smaller after accounting for education, some divergent employment trends predated the widespread adoption of generative AI, and the estimated gap was larger in the ADP analysis sample than in national survey benchmarks [45].
-
-- **Federal Reserve Bank of Cleveland (2026):** In their study, Cline and Kaymak compared unemployment outcomes across 20 occupational groups ranked by AI exposure. They used January 2015–December 2019 as the pre-AI baseline and May 2025–April 2026 as the post-AI comparison period. For workers aged 23–54, the increase in unemployment in the most AI-exposed occupations was approximately one percentage point greater than in the least-exposed occupations. Under the LLM-rated task-exposure measure, the estimated difference was approximately 1.3 percentage points. For workers aged 23–30, the corresponding fitted difference was approximately two percentage points. The researchers also found that, under task-based exposure measures, job-finding rates declined approximately six percentage points more in the most-exposed occupations than in the least-exposed ones. The results did not show a consistent, statistically robust relationship between AI exposure and job-separation rates. These findings represent observational relationships and should not be interpreted as definitive causal evidence that AI directly caused the observed unemployment changes [46].
-
-These findings must be interpreted within their respective populations, methodologies, and limitations. They do not prove that AI will never eliminate jobs or that every profession will continue to grow.
-
-**Conclusion:** The evidence synthesized in this review does not support the absolute judgment that AI will inevitably replace human workers and eliminate most jobs. Instead, the evidence indicates that AI is transforming the nature of work, automating certain responsibilities, reducing demand for some positions, and creating new opportunities in others.
-
-The distinction between replacing tasks and replacing entire professions is therefore essential.
+**Conclusion:** The evidence indicates that AI is changing the nature of work, automating certain responsibilities, and potentially reducing demand for some positions. Its employment effects are more complex than a simple prediction of widespread job elimination.
 
 **The conclusion is not that AI will never replace humans. It is that the relationship between AI capabilities and human employment is far more complex than the prediction that AI will simply eliminate most jobs.**
 
-## 16. Discussion, Conclusion, and Future Research
+## 15. Discussion, Conclusion, and Future Research
 
 The evidence reviewed in this article points to an uneven transition rather than a binary replacement outcome. The technical evaluations in Section 6 demonstrate that AI can perform or accelerate advanced cybersecurity tasks in defined environments, while Section 7 examines how automation exposure differs across professional roles. Section 12 presents competing interpretations of these developments.
 
@@ -2129,155 +1789,79 @@ O'Callahan, R. (2026, September 24). *Goodbye Google*.
 
 https://robert.ocallahan.org/2026/09/goodbye-google.html
 
-[31] [News Report]
-
-Reuters. (2026, November 30). *German Cybersecurity Agency Examines Claim RSA-2048 Encryption Was Cracked*.
-
-https://www.reuters.com/business/media-telecom/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-2026-11-30/
-
-[32] [News Report]
-
-Soni, A., & Jayaprakash, P. (2026, November 30). *AI Encryption Scare Ebbs, but New Security Fears Emerge*. Reuters.
-
-https://www.reuters.com/legal/government/ai-encryption-scare-ebbs-new-security-fears-emerge-2026-11-30/
-
-[33] [Independent Expert Technical Assessment]
-
-Cryptography Incident Review Group. (2026, November 30). *Initial Assessment of Anthropic's Findings on Lattice Cryptography*.
-
-https://cirg.org/statements/1/
-
-[34] [Official Government Technical Standards]
-
-National Institute of Standards and Technology. (2024, August 13). *Post-Quantum Cryptography Standards*.
-
-- FIPS 203: *Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM)*.
-
-  https://csrc.nist.gov/pubs/fips/203/final
-
-- FIPS 204: *Module-Lattice-Based Digital Signature Standard (ML-DSA)*.
-
-  https://csrc.nist.gov/pubs/fips/204/final
-
-- FIPS 205: *Stateless Hash-Based Digital Signature Standard (SLH-DSA)*.
-
-  https://csrc.nist.gov/pubs/fips/205/final
-
-[35] [Official Government Technical Report]
-
-Moody, D., Perlner, R., Regenscheid, A., Robinson, A., & Cooper, D. (2026, October). *Transition to Post-Quantum Cryptography Standards*. NIST Interagency/Internal Report 8547.
-
-https://doi.org/10.6028/NIST.IR.8547
-
-[36] [Official Government Technical Guidance / White Paper]
-
-Barker, E., Chen, L., Cooper, D., Moody, D., Regenscheid, A., Souppaya, M., Newhouse, W., Housley, R., Turner, S., Barker, W., & Kent, K. (2026, June 29). *Considerations for Achieving Crypto Agility: Strategies and Practices*. NIST Cybersecurity White Paper 39-upd1.
-
-https://doi.org/10.6028/NIST.CSWP.39-upd1
-
-[37] [Peer-Reviewed Journal Article]
+[31] [Peer-Reviewed Journal Article]
 
 Lin, Z. (2026, July 8). Six misconceptions about large language models: A minimal model and diagnostic taxonomy. *PNAS Nexus, 5*(7), pgag236.
 
 https://doi.org/10.1093/pnasnexus/pgag236
 
-[38] [Peer-Reviewed Journal Article]
+[32] [Peer-Reviewed Journal Article]
 
 Runco, M. A., & Jaeger, G. J. (2012). The standard definition of creativity. *Creativity Research Journal, 24*(1), 92–96.
 
 https://doi.org/10.1080/10400419.2012.650092
 
-[39] [Institutional Research Report]
+[33] [Institutional Research Report]
 
 OECD. (2025). *Seven Questions About Creativity and Creative Thinking: What Do PISA 2022 Data Tell Us?* OECD Publishing.
 
 https://doi.org/10.1787/0aa52128-en
 
-[40] [Peer-Reviewed Journal Article]
+[34] [Peer-Reviewed Journal Article]
 
 Silver, D., Hubert, T., Schrittwieser, J., Antonoglou, I., Lai, M., Guez, A., Lanctot, M., Sifre, L., Kumaran, D., Graepel, T., Lillicrap, T., Simonyan, K., & Hassabis, D. (2018). A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play. *Science, 362*(6419), 1140–1144.
 
 https://doi.org/10.1126/science.aar6404
 
-[41] [Official Company Research Publication]
+[35] [Official Company Research Publication]
 
 Silver, D., Hubert, T., Schrittwieser, J., & Hassabis, D. (2018, December 6). *AlphaZero: Shedding New Light on Chess, Shogi, and Go*. Google DeepMind.
 
 https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/
 
-[42] [Peer-Reviewed Journal Article]
+[36] [Peer-Reviewed Journal Article]
 
 Schut, L., Tomašev, N., McGrath, T., Hassabis, D., Paquet, U., & Kim, B. (2025). Bridging the human–AI knowledge gap through concept discovery and transfer in AlphaZero. *Proceedings of the National Academy of Sciences, 122*(13), e2406675122.
 
 https://doi.org/10.1073/pnas.2406675122
 
-[43] [Peer-Reviewed Journal Article]
+[37] [Peer-Reviewed Journal Article]
 
 Doshi, A. R., & Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. *Science Advances, 10*(28), eadn5290.
 
 https://doi.org/10.1126/sciadv.adn5290
 
-[44] [Peer-Reviewed Journal Article]
+[38] [Peer-Reviewed Journal Article]
 
 Wang, D., Huang, D., Shen, H., & Uzzi, B. (2026). A large-scale comparison of divergent creativity in humans and large language models. *Nature Human Behaviour, 10*, 531–540.
 
 https://doi.org/10.1038/s41562-025-02331-1
 
-[45] [Institutional Working Paper]
+[39] [Institutional Working Paper]
 
 Brynjolfsson, E., Chandar, B., & Chen, R. (2026, August 12; revised version). *Canaries in the Coal Mine? Six Facts About the Recent Employment Effects of Artificial Intelligence*. Stanford Digital Economy Lab.
 
 https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/
 
-[46] [Institutional Economic Research / Economic Commentary]
+[40] [Institutional Economic Research / Economic Commentary]
 
 Cline, A., & Kaymak, B. (2026, November 9). *Job Finding and Unemployment in the Age of AI*. Federal Reserve Bank of Cleveland, Economic Commentary 2026-26.
 
 https://doi.org/10.26509/frbc-ec-202626
 
-[47] [Industry Survey / Global Research Report]
+[41] [Industry Survey / Global Research Report]
 
 Tinkoff, D., Van der Veken, L., Chui, M., & Balakrishnan, T. (2026, August 25). *The State of AI in 2026: On the Road to ROI*. McKinsey Global Survey.
 
 https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
 
-[48] [News Report]
-
-Khandelwal, S. (2026, December 1). *Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical*. The Hacker News.
-
-https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html
-
-[49] [Government Cybersecurity Statement]
-
-UK National Cyber Security Centre. (2026, December 1). *NCSC Statement on Recent Post-Quantum Cryptography Research*.
-
-https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf
-
-[50] [Official Government Security Advisory / Press Release]
-
-National Security Agency. (2026, December 2). *NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems*.
-
-https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
-
-[51] [Joint Government Cybersecurity Statement]
-
-Office of the National Cyber Director, National Security Agency, & Cybersecurity and Infrastructure Security Agency. (2026, December 2). *Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities*.
-
-https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
-
-[52] [Official AI Research Publication / Research Repository]
-
-Anthropic. (2026, November 30). *Four papers on lattices: A Lean 4 formalization* [Research repository]. GitHub.
-
-https://github.com/anthropics/formal-math/blob/main/lattices
-
-[53] [Institutional Field Guide]
+[42] [Institutional Field Guide]
 
 SANS Institute. (2026, August 12). *VulnOps Field Guide*.
 
 https://www.sans.org/white-papers/vulnops-field-guide
 
-[54] [Official FreeBSD Security Advisory]
+[43] [Official FreeBSD Security Advisory]
 
 FreeBSD Security Advisories. (2026, March 26). FreeBSD-SA-26:08.rpcsec_gss: Remote Code Execution via RPCSEC_GSS Packet Validation.
 
